@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- site:head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="DeMarko Fulcher" href="/feed.xml">
+<link rel="canonical" href="https://demarkolfulcher.github.io/cv/">
+<meta property="og:url" content="https://demarkolfulcher.github.io/cv/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CV · DeMarko Fulcher">
+<meta property="og:description" content="CV of DeMarko Fulcher: education, research and teaching experience, projects, competitions and skills.">
+<!-- /site:head -->
+<title>CV · DeMarko Fulcher</title>
+<meta name="description" content="CV of DeMarko Fulcher: education, research and teaching experience, projects, competitions and skills.">
+</head>
+<body>
+<!-- site:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-name" href="/">DeMarko Fulcher</a>
+    <nav aria-label="Main">
+      <a href="/">About</a>
+      <a href="/projects/">Projects</a>
+      <a href="/teaching/">Teaching</a>
+      <a href="/blog/">Blog</a>
+      <a href="/cv/" aria-current="page">CV</a>
+    </nav>
+  </div>
+</header>
+<!-- /site:header -->
+<main id="main" class="wrap">
+<h1>CV</h1>
+<nav class="toc" aria-label="On this page">
+  <span class="label">On this page</span>
+  <a href="#education">Education</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#competitions">Competitions</a>
+  <a href="#skills">Skills</a>
+  <a href="#certifications">Certifications</a>
+</nav>
+
+<h2 id="education">Education</h2>
+<div class="entries">
+  <section class="entry">
+    <h3>M.S., Computer Science</h3>
+    <p class="meta">Feb 2026 – May 2027 (expected) · University of Maryland, Baltimore County (UMBC), Baltimore, MD</p>
+  </section>
+  <section class="entry">
+    <h3>B.A., Mathematics</h3>
+    <p class="meta">Aug 2020 – May 2025 · University of Maryland, Baltimore County (UMBC), Baltimore, MD</p>
+  </section>
+</div>
+
+<h2 id="experience">Experience</h2>
+<div class="entries">
+  <section class="entry">
+    <h3>Graduate Research Assistant, ATOMS Lab, UMBC</h3>
+    <p class="meta">July 2026 – Present · AI-Theory Oriented Molecular Science Lab · funded by an Amazon Scientist grant</p>
+    <ul>
+      <li>Define statistical thermodynamic ensembles in a formal environment and formalize the mathematics needed to derive their properties.</li>
+      <li>Implement Markov chain Monte Carlo code, in general and for simulations of molecular systems in particular, and verify it using definitions and theorems.</li>
+      <li>Develop training materials that teach scientists and engineers to use these methods and to reason rigorously about chemistry and chemical engineering.</li>
+    </ul>
+  </section>
+  <section class="entry">
+    <h3>Graduate Teaching Assistant, Protocol Analysis Lab (PAL), UMBC</h3>
+    <p class="meta">Sep 2025 – Aug 2026</p>
+    <ul>
+      <li>Ran interactive Cryptographic Protocol Shapes Analyzer (CPSA) workshops that taught students the core methods of formal verification and security protocol analysis.</li>
+      <li>Guided students in building formal models of complex cryptographic protocols and in using CPSA to analyze their structural security properties and find vulnerabilities.</li>
+      <li>Taught students to apply the Dolev–Yao threat model to judge how well a protocol holds up against active network adversaries.</li>
+    </ul>
+  </section>
+  <section class="entry">
+    <h3>IT Intern, Bello Machre</h3>
+    <p class="meta">Jan 2026 – May 2026</p>
+    <ul>
+      <li>Tracked and documented end-of-life IT inventory slated for recycling, keeping records fully compliant and 100% accurate across retired hardware.</li>
+      <li>Ran IT onboarding for new hires end to end: provisioned user accounts, set access permissions, and gave initial technical support.</li>
+      <li>Configured, cataloged and deployed workstations, mobile devices and peripherals for incoming staff, making sure all hardware met the organization's security and performance standards.</li>
+    </ul>
+  </section>
+  <section class="entry">
+    <h3>Student Intern, AI4ALL</h3>
+    <p class="meta">Jul 2024 – Dec 2024</p>
+    <ul>
+      <li>Guided students through foundational AI/ML coursework, explaining algorithms, the underlying math and core machine learning concepts.</li>
+      <li>Supported students through end-to-end ML projects, with hands-on help on model architecture, data preprocessing, hyperparameter tuning and debugging.</li>
+      <li>Helped students turn theory into working supervised and unsupervised models, neural networks and data pipelines.</li>
+    </ul>
+  </section>
+</div>
+
+<h2 id="projects">Projects</h2>
+<p class="muted">More detail on each is on the <a href="/projects/">Projects page</a>.</p>
+<div class="entries">
+  <section class="entry">
+    <h3><a href="/projects/leansmiles/">LeanSMILES: Formally Verified Molecular Machine Learning in Lean 4</a></h3>
+    <p class="meta">Oct 2026 · <a href="https://leansmiles.netlify.app/">Demo</a></p>
+    <ul>
+      <li>Implemented iterative ridge regression solvers (gradient descent, Jacobi, Gauss–Seidel) in Lean 4 and proved in Mathlib that they converge to the loss minimizer, using contraction bounds under weighted diagonal dominance.</li>
+      <li>Built exact rational-arithmetic certificate checks that guarantee, before training, that a model will reach a given error tolerance, and proved each check sound.</li>
+      <li>Designed the Pipelines module, which links SMILES parsing, molecular fingerprints and certified regression into verified end-to-end ML pipelines, demonstrated on aqueous solubility prediction.</li>
+    </ul>
+  </section>
+  <section class="entry">
+    <h3><a href="/projects/seal-c-review/">Source Code Review of SEAL-C</a></h3>
+    <p class="meta">Feb 2026 – June 2026</p>
+    <ul>
+      <li>Reviewed the source of the SEAL-C digital media authentication framework for memory safety, reliability, and the correctness of its cryptographic signing and validation.</li>
+      <li>Found critical security flaws, including RSA padding bypasses, revoked-key bypasses, global private key exposure and memory leaks.</li>
+      <li>Wrote targeted patches and proposed a memory-safe Rust re-implementation of SEAL to eliminate memory corruption vulnerabilities.</li>
+    </ul>
+  </section>
+  <section class="entry">
+    <h3><a href="/projects/polymer-protocol/">Formal Methods Security Analysis of the Polymer Protocol</a></h3>
+    <p class="meta">Aug 2024 – May 2025</p>
+    <ul>
+      <li>Formally analyzed Polymer, a post-quantum symmetric key agreement framework that combines HARPS and Leighton–Micali schemes, using CPSA under the Dolev–Yao threat model.</li>
+      <li>Modeled multi-party protocol strands, wrote custom encryption macros to simulate XOR (which CPSA does not support natively), and found a malicious trust agent attack caused by improper low-depth HARPS key generation.</li>
+      <li>Co-wrote a paper documenting the findings and the methods and tools used in the analysis.</li>
+    </ul>
+  </section>
+</div>
+
+<h2 id="competitions">Competitions</h2>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Competition</th><th>Result</th><th>Date</th></tr></thead>
+    <tbody>
+      <tr><td>DawgCTF 2025 (national CTF hosted by UMBC)</td><td><strong>1st Place</strong></td><td>Apr 2025</td></tr>
+      <tr><td>Spring NCL CTF</td><td><strong>13th Place</strong> (98th percentile)</td><td>Apr 2025</td></tr>
+      <tr><td>UMBC Cyber Defense Exercise (CDE) 2024</td><td><strong>2nd Place</strong></td><td>Oct 2024</td></tr>
+    </tbody>
+  </table>
+</div>
+<ul>
+  <li><strong>DawgCTF:</strong> solved challenges in web exploitation, reverse engineering, cryptography and forensics, and worked with teammates to analyze vulnerabilities and write custom exploits.</li>
+  <li><strong>NCL:</strong> solved challenges in OSINT, web exploitation, cryptography, network traffic analysis and password cracking.</li>
+  <li><strong>CDE:</strong> secured Windows systems in a simulated enterprise network (Registry, Active Directory, IIS hardening) and set up access controls and network defenses against live simulated attacks.</li>
+</ul>
+
+<h2 id="skills">Technical skills</h2>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Area</th><th>Tools</th></tr></thead>
+    <tbody>
+      <tr><td>Programming languages</td><td>Python, C, Rust, Haskell</td></tr>
+      <tr><td>Assembly</td><td>x86</td></tr>
+      <tr><td>Theorem provers / SMT</td><td>Lean, Rocq, Z3</td></tr>
+      <tr><td>Program analysis</td><td>Ghidra, GDB, angr</td></tr>
+      <tr><td>Virtualization</td><td>VMware, VirtualBox, QEMU</td></tr>
+      <tr><td>Development tools</td><td>Git, Docker, Nix</td></tr>
+      <tr><td>Linux</td><td>NixOS, Arch, Ubuntu</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="certifications">Certifications</h2>
+<ul>
+  <li><strong>CompTIA Security+ CE</strong>: issued Sep 2025, expires Sep 2028</li>
+</ul>
+</main>
+<!-- site:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; DeMarko Fulcher</p>
+    <nav aria-label="Elsewhere">
+      <a href="mailto:demarko.fulchersb@gmail.com">Email</a>
+      <a href="https://github.com/demarkoLfulcher">GitHub</a>
+      <a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+</footer>
+<!-- /site:footer -->
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- site:head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="DeMarko Fulcher" href="/feed.xml">
+<link rel="canonical" href="https://demarkolfulcher.github.io/projects/leansmiles/">
+<meta property="og:url" content="https://demarkolfulcher.github.io/projects/leansmiles/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LeanSMILES · DeMarko Fulcher">
+<meta property="og:description" content="A molecular ML pipeline in Lean 4 with machine-checked convergence proofs for its ridge regression solvers and certified error bounds.">
+<!-- /site:head -->
+<title>LeanSMILES · DeMarko Fulcher</title>
+<meta name="description" content="A molecular ML pipeline in Lean 4 with machine-checked convergence proofs for its ridge regression solvers and certified error bounds.">
+</head>
+<body>
+<!-- site:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-name" href="/">DeMarko Fulcher</a>
+    <nav aria-label="Main">
+      <a href="/">About</a>
+      <a href="/projects/" aria-current="page">Projects</a>
+      <a href="/teaching/">Teaching</a>
+      <a href="/blog/">Blog</a>
+      <a href="/cv/">CV</a>
+    </nav>
+  </div>
+</header>
+<!-- /site:header -->
+<main id="main" class="wrap">
+<article>
+  <header class="post-header">
+    <h1>LeanSMILES: Formally Verified Molecular Machine Learning in Lean 4</h1>
+    <p class="meta">Oct 2026 · Lean 4, Mathlib</p>
+    <p class="actions"><a class="button primary" href="https://leansmiles.netlify.app/">Demo</a></p>
+  </header>
+
+  <p>LeanSMILES is a molecular machine learning pipeline written and verified in Lean 4. It is demonstrated on <strong>aqueous solubility prediction</strong>.</p>
+
+  <h2>What I built</h2>
+  <ul>
+    <li><strong>Verified iterative solvers.</strong> I implemented ridge regression solvers (gradient descent, Jacobi, and Gauss–Seidel) and proved in Mathlib that each converges to the loss minimizer, using contraction bounds under weighted diagonal dominance.</li>
+    <li><strong>Certified error bounds.</strong> Exact rational-arithmetic certificate checks guarantee, <em>before training</em>, that a model will reach a given error tolerance. Each check is proved sound.</li>
+    <li><strong>End-to-end pipelines.</strong> I designed the Pipelines module, which links SMILES parsing, molecular fingerprint representations and certified regression into verified end-to-end ML pipelines.</li>
+  </ul>
+</article>
+<p class="back"><a href="/projects/">&larr; All projects</a></p>
+</main>
+<!-- site:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; DeMarko Fulcher</p>
+    <nav aria-label="Elsewhere">
+      <a href="mailto:demarko.fulchersb@gmail.com">Email</a>
+      <a href="https://github.com/demarkoLfulcher">GitHub</a>
+      <a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+</footer>
+<!-- /site:footer -->
+</body>
+</html>

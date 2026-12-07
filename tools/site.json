@@ -1,0 +1,31 @@
+{
+  "title": "DeMarko Fulcher",
+  "url": "https://demarkolfulcher.github.io",
+  "author": "DeMarko Fulcher",
+  "nav": [
+    {"title": "About", "url": "/"},
+    {"title": "Projects", "url": "/projects/"},
+    {"title": "Teaching", "url": "/teaching/"},
+    {"title": "Blog", "url": "/blog/"},
+    {"title": "CV", "url": "/cv/"}
+  ],
+  "footer_links": [
+    {"title": "Email", "url": "mailto:demarko.fulchersb@gmail.com"},
+    {"title": "GitHub", "url": "https://github.com/demarkoLfulcher"},
+    {"title": "LinkedIn", "url": "https://www.linkedin.com/in/demarko-fulcher-UMBC"},
+    {"title": "RSS", "url": "/feed.xml"}
+  ],
+  "recent_posts_on_home": 3,
+  "redirects": {
+    "/about/": "/",
+    "/about.html": "/",
+    "/resume/": "/cv/",
+    "/portfolio/": "/projects/",
+    "/portfolio/leansmiles/": "/projects/leansmiles/",
+    "/portfolio/seal-c-review/": "/projects/seal-c-review/",
+    "/portfolio/polymer-protocol/": "/projects/polymer-protocol/",
+    "/teaching/pal-cpsa-workshops.html": "/teaching/#cpsa",
+    "/teaching/ai4all.html": "/teaching/#ai4all",
+    "/blog-posts/": "/blog/"
+  }
+}

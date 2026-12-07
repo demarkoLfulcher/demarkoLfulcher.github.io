@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- site:head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="DeMarko Fulcher" href="/feed.xml">
+<link rel="canonical" href="https://demarkolfulcher.github.io/projects/polymer-protocol/">
+<meta property="og:url" content="https://demarkolfulcher.github.io/projects/polymer-protocol/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Polymer Protocol Analysis · DeMarko Fulcher">
+<meta property="og:description" content="A formal CPSA analysis of Polymer, a post-quantum symmetric key agreement protocol, that found a malicious trust agent attack.">
+<!-- /site:head -->
+<title>Polymer Protocol Analysis · DeMarko Fulcher</title>
+<meta name="description" content="A formal CPSA analysis of Polymer, a post-quantum symmetric key agreement protocol, that found a malicious trust agent attack.">
+</head>
+<body>
+<!-- site:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-name" href="/">DeMarko Fulcher</a>
+    <nav aria-label="Main">
+      <a href="/">About</a>
+      <a href="/projects/" aria-current="page">Projects</a>
+      <a href="/teaching/">Teaching</a>
+      <a href="/blog/">Blog</a>
+      <a href="/cv/">CV</a>
+    </nav>
+  </div>
+</header>
+<!-- /site:header -->
+<main id="main" class="wrap">
+<article>
+  <header class="post-header">
+    <h1>Formal Methods Security Analysis of the Polymer Protocol</h1>
+    <p class="meta">Aug 2024 – May 2025 · CPSA, Dolev–Yao model</p>
+  </header>
+
+  <p>Polymer is a post-quantum symmetric key agreement framework that combines <strong>HARPS</strong> and <strong>Leighton–Micali</strong> schemes. We analyzed it formally with the Cryptographic Protocol Shapes Analyzer (CPSA) under the Dolev–Yao threat model.</p>
+
+  <h2>Approach</h2>
+  <ul>
+    <li>Modeled the multi-party protocol strands in CPSA.</li>
+    <li>Wrote custom encryption macros to simulate XOR, which CPSA does not support natively.</li>
+  </ul>
+
+  <h2>Result</h2>
+  <p>We found a <strong>malicious trust agent attack</strong> caused by improper low-depth HARPS key generation. We wrote a paper documenting the findings and the methods and tools we used.</p>
+</article>
+<p class="back"><a href="/projects/">&larr; All projects</a></p>
+</main>
+<!-- site:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; DeMarko Fulcher</p>
+    <nav aria-label="Elsewhere">
+      <a href="mailto:demarko.fulchersb@gmail.com">Email</a>
+      <a href="https://github.com/demarkoLfulcher">GitHub</a>
+      <a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+</footer>
+<!-- /site:footer -->
+</body>
+</html>
