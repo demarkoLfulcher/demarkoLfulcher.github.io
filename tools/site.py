@@ -124,30 +124,39 @@ def render_header(cfg, page_url):
         href = item["url"]
         here = page_url == "/" if href == "/" else page_url.startswith(href)
         current = ' aria-current="page"' if here else ""
-        links.append(f'      <a href="{attr(href)}"{current}>{html.escape(item["title"])}</a>')
+        title = item["title"]
+        links.append(f'    <a href="{attr(href)}" data-label="{attr(title.lower())}"{current}><span>{html.escape(title)}</span></a>')
+    # Home shows the email address in big type; every other page shows the name and links home.
+    if page_url == "/":
+        big = f'<a href="mailto:{attr(cfg["email"])}">{html.escape(cfg["email"])}</a>'
+        pic = cfg["portrait"]
+        portrait = [f'  <img class="portrait" src="{attr(pic["src"])}" alt="{attr(pic["alt"])}" width="200" height="257">']
+    else:
+        big = f'<a href="/">{html.escape(cfg["title"])}</a>'
+        portrait = []
     return "\n".join([
         '<a class="skip" href="#main">Skip to content</a>',
-        '<header class="site-header">',
-        '  <div class="wrap">',
-        f'    <a class="site-name" href="/">{html.escape(cfg["title"])}</a>',
-        '    <nav aria-label="Main">',
-        *links,
-        "    </nav>",
-        "  </div>",
+        '<header class="masthead">',
+        f"  {big}",
+        '  <img class="mascot" src="/images/mascot.svg" alt="" width="160" height="190">',
         "</header>",
+        '<div class="side">',
+        *portrait,
+        '  <nav aria-label="Main">',
+        *links,
+        "  </nav>",
+        "</div>",
     ])
 
 
 def render_footer(cfg):
-    links = [f'      <a href="{attr(i["url"])}">{html.escape(i["title"])}</a>' for i in cfg["footer_links"]]
+    links = [f'    <a href="{attr(i["url"])}">{html.escape(i["title"])}</a>' for i in cfg["footer_links"]]
     return "\n".join([
         '<footer class="site-footer">',
-        '  <div class="wrap">',
-        f'    <p>&copy; {html.escape(cfg["author"])}</p>',
-        '    <nav aria-label="Elsewhere">',
+        '  <nav aria-label="Elsewhere">',
         *links,
-        "    </nav>",
-        "  </div>",
+        "  </nav>",
+        f'  <p>&copy; {html.escape(cfg["author"])}</p>',
         "</footer>",
     ])
 

@@ -19,35 +19,49 @@
 <body>
 <!-- site:header -->
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap">
-    <a class="site-name" href="/">DeMarko Fulcher</a>
-    <nav aria-label="Main">
-      <a href="/">About</a>
-      <a href="/projects/" aria-current="page">Projects</a>
-      <a href="/teaching/">Teaching</a>
-      <a href="/blog/">Blog</a>
-      <a href="/cv/">CV</a>
-    </nav>
-  </div>
+<header class="masthead">
+  <a href="/">DeMarko Fulcher</a>
+  <img class="mascot" src="/images/mascot.svg" alt="" width="160" height="190">
 </header>
+<div class="side">
+  <nav aria-label="Main">
+    <a href="/" data-label="about"><span>About</span></a>
+    <a href="/projects/" data-label="projects" aria-current="page"><span>Projects</span></a>
+    <a href="/teaching/" data-label="teaching"><span>Teaching</span></a>
+    <a href="/blog/" data-label="blog"><span>Blog</span></a>
+    <a href="/cv/" data-label="cv"><span>CV</span></a>
+    <a href="https://leansmiles.netlify.app/" data-label="leansmiles"><span>LeanSMILES</span></a>
+  </nav>
+</div>
 <!-- /site:header -->
-<main id="main" class="wrap">
+<main id="main">
 <h1>Projects</h1>
-<p class="muted">Selected research and security projects. Click a title for the full write-up.</p>
+<p class="muted">Research, security and systems projects. Each title links to a write-up or to the code.</p>
 
 <div class="entries">
   <article class="entry">
     <h2><a href="/projects/leansmiles/">LeanSMILES: Formally Verified Molecular Machine Learning in Lean 4</a></h2>
     <p class="meta">Oct 2026 · Lean 4, Mathlib</p>
     <p>A molecular ML pipeline written in Lean 4, from SMILES parsing to ridge regression, with machine-checked proofs that its solvers converge and certificates that guarantee error bounds before training.</p>
-    <p class="actions"><a class="button primary" href="https://leansmiles.netlify.app/">Demo</a></p>
+    <p class="actions"><a class="button" href="https://leansmiles.netlify.app/">Demo</a></p>
+  </article>
+
+  <article class="entry">
+    <h2><a href="https://github.com/demarkoLfulcher/cmsc-621-counting-primes-using-concurrency">Counting Primes using Concurrency</a></h2>
+    <p class="meta">Mar 2026 · Go · code on GitHub</p>
+    <p>A concurrent prime counter built from a dispatcher, a pool of workers and a consolidator. It processes a 1 GB file in about 44 seconds and a 4 GB file in under 3 minutes. I benchmarked it across worker counts, partition sizes and chunk sizes to find where adding workers stops helping.</p>
   </article>
 
   <article class="entry">
     <h2><a href="/projects/seal-c-review/">Source Code Review of SEAL-C</a></h2>
     <p class="meta">Feb 2026 – June 2026 · C, Rust, manual code review</p>
     <p>A security review of the SEAL-C media authentication framework. It found RSA padding bypasses, revoked-key bypasses, global private key exposure and memory leaks, and led to a proposed memory-safe Rust re-implementation.</p>
+  </article>
+
+  <article class="entry">
+    <h2><a href="https://github.com/demarkoLfulcher/cmsc-487-s-des-project">S-DES Cryptanalysis: Meet-in-the-Middle Attack</a></h2>
+    <p class="meta">Feb 2025 · Python · code on GitHub</p>
+    <p>The Simplified DES block cipher written from scratch, plus an attack that recovers a 20-bit Double S-DES key in about 0.9 seconds, roughly 190× faster than brute force.</p>
   </article>
 
   <article class="entry">
@@ -59,15 +73,13 @@
 </main>
 <!-- site:footer -->
 <footer class="site-footer">
-  <div class="wrap">
-    <p>&copy; DeMarko Fulcher</p>
-    <nav aria-label="Elsewhere">
-      <a href="mailto:demarko.fulchersb@gmail.com">Email</a>
-      <a href="https://github.com/demarkoLfulcher">GitHub</a>
-      <a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
-      <a href="/feed.xml">RSS</a>
-    </nav>
-  </div>
+  <nav aria-label="Elsewhere">
+    <a href="mailto:demarko.fulchersb@gmail.com">Email</a>
+    <a href="https://github.com/demarkoLfulcher">GitHub</a>
+    <a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
+    <a href="/feed.xml">RSS</a>
+  </nav>
+  <p>&copy; DeMarko Fulcher</p>
 </footer>
 <!-- /site:footer -->
 </body>

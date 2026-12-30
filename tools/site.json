@@ -2,12 +2,18 @@
   "title": "DeMarko Fulcher",
   "url": "https://demarkolfulcher.github.io",
   "author": "DeMarko Fulcher",
+  "email": "demarko.fulchersb@gmail.com",
+  "portrait": {
+    "src": "/images/demarko.jpg",
+    "alt": "DeMarko Fulcher in a yellow Bmore beanie and glasses, looking off to the side."
+  },
   "nav": [
     {"title": "About", "url": "/"},
     {"title": "Projects", "url": "/projects/"},
     {"title": "Teaching", "url": "/teaching/"},
     {"title": "Blog", "url": "/blog/"},
-    {"title": "CV", "url": "/cv/"}
+    {"title": "CV", "url": "/cv/"},
+    {"title": "LeanSMILES", "url": "https://leansmiles.netlify.app/"}
   ],
   "footer_links": [
     {"title": "Email", "url": "mailto:demarko.fulchersb@gmail.com"},

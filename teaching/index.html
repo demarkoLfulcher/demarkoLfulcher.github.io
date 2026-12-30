@@ -19,22 +19,24 @@
 <body>
 <!-- site:header -->
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap">
-    <a class="site-name" href="/">DeMarko Fulcher</a>
-    <nav aria-label="Main">
-      <a href="/">About</a>
-      <a href="/projects/">Projects</a>
-      <a href="/teaching/" aria-current="page">Teaching</a>
-      <a href="/blog/">Blog</a>
-      <a href="/cv/">CV</a>
-    </nav>
-  </div>
+<header class="masthead">
+  <a href="/">DeMarko Fulcher</a>
+  <img class="mascot" src="/images/mascot.svg" alt="" width="160" height="190">
 </header>
+<div class="side">
+  <nav aria-label="Main">
+    <a href="/" data-label="about"><span>About</span></a>
+    <a href="/projects/" data-label="projects"><span>Projects</span></a>
+    <a href="/teaching/" data-label="teaching" aria-current="page"><span>Teaching</span></a>
+    <a href="/blog/" data-label="blog"><span>Blog</span></a>
+    <a href="/cv/" data-label="cv"><span>CV</span></a>
+    <a href="https://leansmiles.netlify.app/" data-label="leansmiles"><span>LeanSMILES</span></a>
+  </nav>
+</div>
 <!-- /site:header -->
-<main id="main" class="wrap">
+<main id="main">
 <h1>Teaching</h1>
-<p class="muted">Teaching and mentoring in formal security protocol analysis and machine learning.</p>
+<p class="muted">Teaching and mentoring in protocol analysis, cyber defense and machine learning.</p>
 
 <div class="entries">
   <section class="entry" id="cpsa">
@@ -44,6 +46,16 @@
       <li>Ran interactive <strong>Cryptographic Protocol Shapes Analyzer (CPSA)</strong> workshops that taught students the core methods of formal verification and security protocol analysis.</li>
       <li>Guided students in building formal models of complex cryptographic protocols and in using CPSA to analyze their structural security properties and find vulnerabilities.</li>
       <li>Taught students to apply the <strong>Dolev–Yao threat model</strong> to judge how well a protocol holds up against active network adversaries.</li>
+    </ul>
+  </section>
+
+  <section class="entry" id="cyber-defense">
+    <h2>Graduate Research Assistant: Cyber Defense Education with Naval Academy</h2>
+    <p class="meta">Aug 2025 – Dec 2025 · <a href="https://github.com/j027/Epic-Research-Infra">Repo</a></p>
+    <ul>
+      <li>Designed hands-on modules and containerized virtual environments with automated assessment checkers for a Naval Academy cyber defense course.</li>
+      <li>Built lab environments for non-technical students, so midshipmen could practice complex defensive techniques.</li>
+      <li>Evaluated student performance, engagement and knowledge retention to measure the impact of the teaching and improve the curriculum.</li>
     </ul>
   </section>
 
@@ -60,15 +72,13 @@
 </main>
 <!-- site:footer -->
 <footer class="site-footer">
-  <div class="wrap">
-    <p>&copy; DeMarko Fulcher</p>
-    <nav aria-label="Elsewhere">
-      <a href="mailto:demarko.fulchersb@gmail.com">Email</a>
-      <a href="https://github.com/demarkoLfulcher">GitHub</a>
-      <a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
-      <a href="/feed.xml">RSS</a>
-    </nav>
-  </div>
+  <nav aria-label="Elsewhere">
+    <a href="mailto:demarko.fulchersb@gmail.com">Email</a>
+    <a href="https://github.com/demarkoLfulcher">GitHub</a>
+    <a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
+    <a href="/feed.xml">RSS</a>
+  </nav>
+  <p>&copy; DeMarko Fulcher</p>
 </footer>
 <!-- /site:footer -->
 </body>

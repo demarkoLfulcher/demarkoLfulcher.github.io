@@ -19,23 +19,24 @@
 <body>
 <!-- site:header -->
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap">
-    <a class="site-name" href="/">DeMarko Fulcher</a>
-    <nav aria-label="Main">
-      <a href="/">About</a>
-      <a href="/projects/">Projects</a>
-      <a href="/teaching/">Teaching</a>
-      <a href="/blog/">Blog</a>
-      <a href="/cv/" aria-current="page">CV</a>
-    </nav>
-  </div>
+<header class="masthead">
+  <a href="/">DeMarko Fulcher</a>
+  <img class="mascot" src="/images/mascot.svg" alt="" width="160" height="190">
 </header>
+<div class="side">
+  <nav aria-label="Main">
+    <a href="/" data-label="about"><span>About</span></a>
+    <a href="/projects/" data-label="projects"><span>Projects</span></a>
+    <a href="/teaching/" data-label="teaching"><span>Teaching</span></a>
+    <a href="/blog/" data-label="blog"><span>Blog</span></a>
+    <a href="/cv/" data-label="cv" aria-current="page"><span>CV</span></a>
+    <a href="https://leansmiles.netlify.app/" data-label="leansmiles"><span>LeanSMILES</span></a>
+  </nav>
+</div>
 <!-- /site:header -->
-<main id="main" class="wrap">
+<main id="main">
 <h1>CV</h1>
 <nav class="toc" aria-label="On this page">
-  <span class="label">On this page</span>
   <a href="#education">Education</a>
   <a href="#experience">Experience</a>
   <a href="#projects">Projects</a>
@@ -43,6 +44,8 @@
   <a href="#skills">Skills</a>
   <a href="#certifications">Certifications</a>
 </nav>
+
+<p>Graduate research assistant and computer science M.S. student specializing in scientific computing, machine learning and cryptographic formal verification in Lean and other tools. Also interested in symbolic execution, binary analysis and static analysis. Currently funded by an Amazon Scientist grant for a project on probabilistic programming in Lean in the ATOMS Lab.</p>
 
 <h2 id="education">Education</h2>
 <div class="entries">
@@ -59,7 +62,7 @@
 <h2 id="experience">Experience</h2>
 <div class="entries">
   <section class="entry">
-    <h3>Graduate Research Assistant, ATOMS Lab, UMBC</h3>
+    <h3>Graduate Research Assistant, <a href="https://atomslab.github.io/">ATOMS Lab</a>, UMBC</h3>
     <p class="meta">July 2026 – Present · AI-Theory Oriented Molecular Science Lab · funded by an Amazon Scientist grant</p>
     <ul>
       <li>Define statistical thermodynamic ensembles in a formal environment and formalize the mathematics needed to derive their properties.</li>
@@ -68,7 +71,34 @@
     </ul>
   </section>
   <section class="entry">
-    <h3>Graduate Teaching Assistant, Protocol Analysis Lab (PAL), UMBC</h3>
+    <h3>Graduate Research Assistant, <a href="https://yiwenhu556.github.io/estel-lab.html">Estel Lab</a></h3>
+    <p class="meta">March 2026 – Present</p>
+    <ul>
+      <li>Research network security for Integrated Space-Air-Ground Networks (ISAGN) and Non-Terrestrial Networks (NTN), evaluating how resilient protocols are across LEO satellite constellations and terrestrial links.</li>
+      <li>Apply formal verification frameworks and mathematical modeling to analyze state-machine correctness, key exchange invariants and threat models in emerging 5G/6G wireless architectures.</li>
+      <li>Study mobile and IoT communication mechanisms and develop lightweight security protocols that maintain data integrity and prevent cross-layer network attacks.</li>
+    </ul>
+  </section>
+  <section class="entry">
+    <h3>IT Intern, <a href="https://bellomachre.org/">Bello Machre</a></h3>
+    <p class="meta">Jan 2026 – May 2026</p>
+    <ul>
+      <li>Tracked and documented end-of-life IT inventory slated for recycling, keeping records compliant across all retired hardware.</li>
+      <li>Researched companies in the DC and Baltimore area that offer HIPAA-compliant data and device destruction, and compiled a list of their services and price ranges.</li>
+      <li>Configured, cataloged and deployed workstations, mobile devices and peripherals for incoming staff.</li>
+    </ul>
+  </section>
+  <section class="entry">
+    <h3>Graduate Research Assistant, Cyber Defense Education with Naval Academy</h3>
+    <p class="meta">Aug 2025 – Dec 2025 · <a href="https://github.com/j027/Epic-Research-Infra">Repo</a></p>
+    <ul>
+      <li>Designed hands-on modules and containerized virtual environments with automated assessment checkers for a Naval Academy cyber defense course.</li>
+      <li>Built lab environments for non-technical students, so midshipmen could practice complex defensive techniques.</li>
+      <li>Evaluated student performance, engagement and knowledge retention to measure the impact of the teaching and improve the curriculum.</li>
+    </ul>
+  </section>
+  <section class="entry">
+    <h3>Graduate Teaching Assistant, <a href="https://cybersecurity.umbc.edu/protocol-analysis-lab-pal/">Protocol Analysis Lab (PAL)</a>, UMBC</h3>
     <p class="meta">Sep 2025 – Aug 2026</p>
     <ul>
       <li>Ran interactive Cryptographic Protocol Shapes Analyzer (CPSA) workshops that taught students the core methods of formal verification and security protocol analysis.</li>
@@ -77,16 +107,7 @@
     </ul>
   </section>
   <section class="entry">
-    <h3>IT Intern, Bello Machre</h3>
-    <p class="meta">Jan 2026 – May 2026</p>
-    <ul>
-      <li>Tracked and documented end-of-life IT inventory slated for recycling, keeping records fully compliant and 100% accurate across retired hardware.</li>
-      <li>Ran IT onboarding for new hires end to end: provisioned user accounts, set access permissions, and gave initial technical support.</li>
-      <li>Configured, cataloged and deployed workstations, mobile devices and peripherals for incoming staff, making sure all hardware met the organization's security and performance standards.</li>
-    </ul>
-  </section>
-  <section class="entry">
-    <h3>Student Intern, AI4ALL</h3>
+    <h3>Student Intern, <a href="https://ai-4-all.org/">AI4ALL</a></h3>
     <p class="meta">Jul 2024 – Dec 2024</p>
     <ul>
       <li>Guided students through foundational AI/ML coursework, explaining algorithms, the underlying math and core machine learning concepts.</li>
@@ -109,12 +130,29 @@
     </ul>
   </section>
   <section class="entry">
+    <h3>Counting Primes using Concurrency</h3>
+    <p class="meta">Mar 2026 · <a href="https://github.com/demarkoLfulcher/cmsc-621-counting-primes-using-concurrency">Repo</a></p>
+    <ul>
+      <li>Built a concurrent prime counter in Go using a dispatcher, worker and consolidator pipeline with goroutines, buffered channels and WaitGroups.</li>
+      <li>Processed a 1 GB file in about 44 seconds and a 4 GB file in under 3 minutes; ran with up to 100 million concurrent workers on a small test file.</li>
+      <li>Benchmarked runtime across worker counts, partition sizes and chunk sizes, and found where scheduling overhead stops extra workers from helping.</li>
+    </ul>
+  </section>
+  <section class="entry">
     <h3><a href="/projects/seal-c-review/">Source Code Review of SEAL-C</a></h3>
     <p class="meta">Feb 2026 – June 2026</p>
     <ul>
       <li>Reviewed the source of the SEAL-C digital media authentication framework for memory safety, reliability, and the correctness of its cryptographic signing and validation.</li>
       <li>Found critical security flaws, including RSA padding bypasses, revoked-key bypasses, global private key exposure and memory leaks.</li>
       <li>Wrote targeted patches and proposed a memory-safe Rust re-implementation of SEAL to eliminate memory corruption vulnerabilities.</li>
+    </ul>
+  </section>
+  <section class="entry">
+    <h3>S-DES Cryptanalysis: Meet-in-the-Middle Attack</h3>
+    <p class="meta">Feb 2025 · <a href="https://github.com/demarkoLfulcher/cmsc-487-s-des-project">Repo</a></p>
+    <ul>
+      <li>Implemented the Simplified Data Encryption Standard (S-DES) block cipher in Python from scratch, including key scheduling, Feistel rounds and weak-key analysis.</li>
+      <li>Recovered a 20-bit Double S-DES key with a meet-in-the-middle attack in about 0.9 seconds, roughly 190× faster than brute force (about 2.9 minutes).</li>
     </ul>
   </section>
   <section class="entry">
@@ -150,9 +188,9 @@
   <table>
     <thead><tr><th>Area</th><th>Tools</th></tr></thead>
     <tbody>
-      <tr><td>Programming languages</td><td>Python, C, Rust, Haskell</td></tr>
+      <tr><td>Programming languages</td><td>Python, C/C++, Rust</td></tr>
       <tr><td>Assembly</td><td>x86</td></tr>
-      <tr><td>Theorem provers / SMT</td><td>Lean, Rocq, Z3</td></tr>
+      <tr><td>Formal methods</td><td>Lean, Z3, CPSA, ProVerif</td></tr>
       <tr><td>Program analysis</td><td>Ghidra, GDB, angr</td></tr>
       <tr><td>Virtualization</td><td>VMware, VirtualBox, QEMU</td></tr>
       <tr><td>Development tools</td><td>Git, Docker, Nix</td></tr>
@@ -168,15 +206,13 @@
 </main>
 <!-- site:footer -->
 <footer class="site-footer">
-  <div class="wrap">
-    <p>&copy; DeMarko Fulcher</p>
-    <nav aria-label="Elsewhere">
-      <a href="mailto:demarko.fulchersb@gmail.com">Email</a>
-      <a href="https://github.com/demarkoLfulcher">GitHub</a>
-      <a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
-      <a href="/feed.xml">RSS</a>
-    </nav>
-  </div>
+  <nav aria-label="Elsewhere">
+    <a href="mailto:demarko.fulchersb@gmail.com">Email</a>
+    <a href="https://github.com/demarkoLfulcher">GitHub</a>
+    <a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
+    <a href="/feed.xml">RSS</a>
+  </nav>
+  <p>&copy; DeMarko Fulcher</p>
 </footer>
 <!-- /site:footer -->
 </body>

@@ -19,25 +19,27 @@
 <body>
 <!-- site:header -->
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap">
-    <a class="site-name" href="/">DeMarko Fulcher</a>
-    <nav aria-label="Main">
-      <a href="/">About</a>
-      <a href="/projects/" aria-current="page">Projects</a>
-      <a href="/teaching/">Teaching</a>
-      <a href="/blog/">Blog</a>
-      <a href="/cv/">CV</a>
-    </nav>
-  </div>
+<header class="masthead">
+  <a href="/">DeMarko Fulcher</a>
+  <img class="mascot" src="/images/mascot.svg" alt="" width="160" height="190">
 </header>
+<div class="side">
+  <nav aria-label="Main">
+    <a href="/" data-label="about"><span>About</span></a>
+    <a href="/projects/" data-label="projects" aria-current="page"><span>Projects</span></a>
+    <a href="/teaching/" data-label="teaching"><span>Teaching</span></a>
+    <a href="/blog/" data-label="blog"><span>Blog</span></a>
+    <a href="/cv/" data-label="cv"><span>CV</span></a>
+    <a href="https://leansmiles.netlify.app/" data-label="leansmiles"><span>LeanSMILES</span></a>
+  </nav>
+</div>
 <!-- /site:header -->
-<main id="main" class="wrap">
+<main id="main">
 <article>
   <header class="post-header">
     <h1>LeanSMILES: Formally Verified Molecular Machine Learning in Lean 4</h1>
     <p class="meta">Oct 2026 · Lean 4, Mathlib</p>
-    <p class="actions"><a class="button primary" href="https://leansmiles.netlify.app/">Demo</a></p>
+    <p class="actions"><a class="button" href="https://leansmiles.netlify.app/">Demo</a></p>
   </header>
 
   <p>LeanSMILES is a molecular machine learning pipeline written and verified in Lean 4. It is demonstrated on <strong>aqueous solubility prediction</strong>.</p>
@@ -53,15 +55,13 @@
 </main>
 <!-- site:footer -->
 <footer class="site-footer">
-  <div class="wrap">
-    <p>&copy; DeMarko Fulcher</p>
-    <nav aria-label="Elsewhere">
-      <a href="mailto:demarko.fulchersb@gmail.com">Email</a>
-      <a href="https://github.com/demarkoLfulcher">GitHub</a>
-      <a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
-      <a href="/feed.xml">RSS</a>
-    </nav>
-  </div>
+  <nav aria-label="Elsewhere">
+    <a href="mailto:demarko.fulchersb@gmail.com">Email</a>
+    <a href="https://github.com/demarkoLfulcher">GitHub</a>
+    <a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
+    <a href="/feed.xml">RSS</a>
+  </nav>
+  <p>&copy; DeMarko Fulcher</p>
 </footer>
 <!-- /site:footer -->
 </body>
