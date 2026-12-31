@@ -2,7 +2,7 @@
   "title": "DeMarko Fulcher",
   "url": "https://demarkolfulcher.github.io",
   "author": "DeMarko Fulcher",
-  "email": "demarko.fulchersb@gmail.com",
+  "email": "demarkf1@umbc.edu",
   "portrait": {
     "src": "/images/demarko.jpg",
     "alt": "DeMarko Fulcher in a yellow Bmore beanie and glasses, looking off to the side."
@@ -16,7 +16,7 @@
     {"title": "LeanSMILES", "url": "https://leansmiles.netlify.app/"}
   ],
   "footer_links": [
-    {"title": "Email", "url": "mailto:demarko.fulchersb@gmail.com"},
+    {"title": "Email", "url": "mailto:demarkf1@umbc.edu"},
     {"title": "GitHub", "url": "https://github.com/demarkoLfulcher"},
     {"title": "LinkedIn", "url": "https://www.linkedin.com/in/demarko-fulcher-UMBC"},
     {"title": "RSS", "url": "/feed.xml"}
