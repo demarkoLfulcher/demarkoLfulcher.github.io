@@ -10,8 +10,8 @@ Pages to skip Jekyll.
 ```
 index.html                 About (home page)
 projects/                  Projects list + one folder per project
-teaching/  cv/  blog/      Other sections
-blog/<slug>/index.html     One folder per blog post (put its images in the same folder)
+teaching/  cv/  posts/     Other sections
+posts/<slug>/index.html    One folder per blog post (put its images in the same folder)
 css/style.css              All styling (light and dark mode)
 images/                    Mascot and the home page picture
 404.html  favicon.svg
@@ -37,7 +37,7 @@ Then commit and push. GitHub Pages publishes in a minute or two.
 
 ### Blog posts
 
-`new-post` creates `blog/<slug>/index.html` with today's date and adds it to the blog list,
+`new-post` creates `posts/<slug>/index.html` with today's date and adds it to the blog list,
 the home page's "Recent posts" section and the RSS feed. In the new file:
 
 - write the post as plain HTML inside `<article>` (the template has a cheat sheet);

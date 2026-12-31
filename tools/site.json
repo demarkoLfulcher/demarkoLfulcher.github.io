@@ -11,7 +11,7 @@
     {"title": "About", "url": "/"},
     {"title": "Projects", "url": "/projects/"},
     {"title": "Teaching", "url": "/teaching/"},
-    {"title": "Blog", "url": "/blog/"},
+    {"title": "Blog", "url": "/posts/"},
     {"title": "CV", "url": "/cv/"},
     {"title": "LeanSMILES", "url": "https://leansmiles.netlify.app/"}
   ],
@@ -32,6 +32,6 @@
     "/portfolio/polymer-protocol/": "/projects/polymer-protocol/",
     "/teaching/pal-cpsa-workshops.html": "/teaching/#cpsa",
     "/teaching/ai4all.html": "/teaching/#ai4all",
-    "/blog-posts/": "/blog/"
+    "/blog-posts/": "/posts/"
   }
 }

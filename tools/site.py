@@ -4,7 +4,7 @@
 The site is ordinary HTML that GitHub Pages serves as-is. This script just keeps
 the repetitive parts in sync, so you never have to edit the nav in ten files.
 
-  python3 tools/site.py new-post "Post title"         create blog/<slug>/index.html, then build
+  python3 tools/site.py new-post "Post title"         create posts/<slug>/index.html, then build
   python3 tools/site.py new-page "Page title" [path]  create <path>/index.html, then build
   python3 tools/site.py build                         refresh shared parts, blog lists, feed, sitemap; then check
   python3 tools/site.py check                         report broken internal links and #anchors
@@ -55,7 +55,7 @@ def html_files():
 
 
 def url_for(path):
-    """File path -> site URL. blog/x/index.html -> /blog/x/ ; 404.html -> /404.html"""
+    """File path -> site URL. posts/x/index.html -> /posts/x/ ; 404.html -> /404.html"""
     rel = path.relative_to(ROOT).as_posix()
     if rel == "index.html":
         return "/"
@@ -95,7 +95,7 @@ def slugify(title):
 def render_head(cfg, page_url, src):
     title = text_of(find(r"<title>(.*?)</title>", src) or cfg["title"])
     desc = html.unescape(find(r'<meta name="description" content="(.*?)"', src) or "")
-    is_post = page_url.startswith("/blog/") and page_url != "/blog/"
+    is_post = page_url.startswith("/posts/") and page_url != "/posts/"
     lines = [
         '<meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width, initial-scale=1">',
@@ -163,7 +163,7 @@ def render_footer(cfg):
 
 def collect_posts():
     posts = []
-    for path in sorted((ROOT / "blog").glob("*/index.html")):
+    for path in sorted((ROOT / "posts").glob("*/index.html")):
         src = path.read_text(encoding="utf-8")
         title = find(r"<h1[^>]*>(.*?)</h1>", src)
         date = find(r'<time[^>]*datetime="(\d{4}-\d{2}-\d{2})"', src)
@@ -195,7 +195,7 @@ def render_recent_posts(cfg, posts):
     return (
         '<h2 id="recent-posts">Recent posts</h2>\n'
         + render_post_list(recent)
-        + '\n<p><a href="/blog/">All posts &rarr;</a></p>'
+        + '\n<p><a href="/posts/">All posts &rarr;</a></p>'
     )
 
 
@@ -403,10 +403,10 @@ def new_post(args):
     date = args.date or dt.date.today().isoformat()
     dt.date.fromisoformat(date)  # validate
     slug = args.slug or slugify(args.title)
-    dest = ROOT / "blog" / slug / "index.html"
+    dest = ROOT / "posts" / slug / "index.html"
     _from_template("post.html", dest, title=html.escape(args.title), date=date, date_long=nice_date(date))
     status = build()
-    print(f"\nNow write your post in {dest.relative_to(ROOT)}  (URL: /blog/{slug}/)")
+    print(f"\nNow write your post in {dest.relative_to(ROOT)}  (URL: /posts/{slug}/)")
     return status
 
 
