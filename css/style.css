@@ -69,13 +69,13 @@ a:hover { color: var(--link-hover); }
 .skip:focus { left: 10px; z-index: 10; }
 
 /* ---------- Masthead ---------- */
-.masthead { grid-area: mast; padding: 14px 110px 12px 4px; }
+.masthead { grid-area: mast; padding: 14px 150px 12px 4px; }
 .masthead a {
   color: var(--text); text-decoration: none; white-space: nowrap;
   font: 400 clamp(1rem, 4.9vw, 2.55rem)/1.2 var(--display); letter-spacing: -.02em;
 }
 .masthead a:hover { color: var(--link-hover); }
-.mascot { position: absolute; top: -46px; right: -26px; width: 142px; height: auto; pointer-events: none; }
+.logo { position: absolute; top: -42px; right: -26px; width: 184px; height: auto; pointer-events: none; }
 
 /* ---------- Side column: picture and big buttons ---------- */
 .side { grid-area: side; padding-bottom: 10px; }
@@ -167,7 +167,7 @@ pre { background: var(--code); padding: .9rem; overflow-x: auto; line-height: 1.
   body { grid-template: "mast" auto "side" auto "main" 1fr "foot" auto / minmax(0, 1fr); width: calc(100% - 20px); margin-top: 34px; font-size: .9375rem; }
   body::before { grid-area: 1 / 1 / 4 / 2; }
   .masthead { padding: 12px 74px 14px 2px; }
-  .mascot { width: 70px; top: -31px; right: -2px; }
+  .logo { width: 104px; top: -30px; right: -4px; }
   .side { display: grid; gap: 7px; padding-bottom: 20px; }
   .side:has(.portrait) { grid-template-columns: minmax(0, 11fr) minmax(0, 14fr); align-items: start; }
   .portrait { margin: 0; }

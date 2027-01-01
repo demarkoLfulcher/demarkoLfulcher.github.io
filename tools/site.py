@@ -138,7 +138,7 @@ def render_header(cfg, page_url):
         '<a class="skip" href="#main">Skip to content</a>',
         '<header class="masthead">',
         f"  {big}",
-        '  <img class="mascot" src="/images/mascot.svg" alt="" width="160" height="190">',
+        '  <img class="logo" src="/images/atoms-lab.png" alt="ATOMS Lab logo" width="600" height="406">',
         "</header>",
         '<div class="side">',
         *portrait,
