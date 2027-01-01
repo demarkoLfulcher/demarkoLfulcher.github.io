@@ -47,7 +47,7 @@ body {
   grid-template: "mast mast" auto "side main" 1fr "foot foot" auto / var(--side) minmax(0, 1fr);
   column-gap: 16px;
   width: min(780px, 100% - 56px);
-  margin: 52px auto 32px;
+  margin: 32px auto;
   padding: 0 10px;
   color: var(--text);
   font: 0.875rem/1.6 var(--body);
@@ -69,13 +69,12 @@ a:hover { color: var(--link-hover); }
 .skip:focus { left: 10px; z-index: 10; }
 
 /* ---------- Masthead ---------- */
-.masthead { grid-area: mast; padding: 14px 150px 12px 4px; }
+.masthead { grid-area: mast; padding: 14px 4px 12px; }
 .masthead a {
   color: var(--text); text-decoration: none; white-space: nowrap;
   font: 400 clamp(1rem, 4.9vw, 2.55rem)/1.2 var(--display); letter-spacing: -.02em;
 }
 .masthead a:hover { color: var(--link-hover); }
-.logo { position: absolute; top: -42px; right: -26px; width: 184px; height: auto; pointer-events: none; }
 
 /* ---------- Side column: picture and big buttons ---------- */
 .side { grid-area: side; padding-bottom: 10px; }
@@ -104,7 +103,7 @@ a:hover { color: var(--link-hover); }
 /* ---------- Main text ---------- */
 main { grid-area: main; padding: 0 12px 28px 0; min-width: 0; }
 h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
-h1 { font: bold 2.1rem/1.15 var(--display); letter-spacing: -.02em; margin: 0 0 .9rem; padding-right: 80px; }
+h1 { font: bold 2.1rem/1.15 var(--display); letter-spacing: -.02em; margin: 0 0 .9rem; }
 h1.hello { font-size: 4.5rem; line-height: .95; margin-bottom: 1.1rem; }
 h2 { font: bold 1.4rem/1.2 var(--display); margin: 2.2rem 0 .7rem; }
 h3 { font-size: .95rem; margin: 1.6rem 0 .25rem; }
@@ -164,17 +163,16 @@ pre { background: var(--code); padding: .9rem; overflow-x: auto; line-height: 1.
 
 /* ---------- Small screens ---------- */
 @media (max-width: 42rem) {
-  body { grid-template: "mast" auto "side" auto "main" 1fr "foot" auto / minmax(0, 1fr); width: calc(100% - 20px); margin-top: 34px; font-size: .9375rem; }
+  body { grid-template: "mast" auto "side" auto "main" 1fr "foot" auto / minmax(0, 1fr); width: calc(100% - 20px); margin-top: 12px; font-size: .9375rem; }
   body::before { grid-area: 1 / 1 / 4 / 2; }
-  .masthead { padding: 12px 74px 14px 2px; }
-  .logo { width: 104px; top: -30px; right: -4px; }
+  .masthead { padding: 12px 2px 14px; }
   .side { display: grid; gap: 7px; padding-bottom: 20px; }
   .side:has(.portrait) { grid-template-columns: minmax(0, 11fr) minmax(0, 14fr); align-items: start; }
   .portrait { margin: 0; }
   .side:not(:has(.portrait)) nav { grid-template-columns: 1fr 1fr; }
   .side nav a { height: 34px; }
   main { padding: 0 4px 24px; }
-  h1 { padding-right: 0; font-size: 1.8rem; }
+  h1 { font-size: 1.8rem; }
   .prose > p { text-align: left; hyphens: manual; }
 }
 
