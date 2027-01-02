@@ -37,19 +37,39 @@
 <h1>Teaching</h1>
 <p class="muted">Teaching and mentoring in protocol analysis, cyber defense and machine learning.</p>
 
-<div class="entries">
-  <section class="entry" id="cpsa">
-    <h2>Graduate Teaching Assistant: CPSA Workshops</h2>
-    <p class="meta">Sep 2025 – Aug 2026 · Protocol Analysis Lab (PAL), UMBC</p>
-    <ul>
-      <li>Ran interactive <strong>Cryptographic Protocol Shapes Analyzer (CPSA)</strong> workshops that taught students the core methods of formal verification and security protocol analysis.</li>
-      <li>Guided students in building formal models of complex cryptographic protocols and in using CPSA to analyze their structural security properties and find vulnerabilities.</li>
-      <li>Taught students to apply the <strong>Dolev–Yao threat model</strong> to judge how well a protocol holds up against active network adversaries.</li>
-    </ul>
-  </section>
+<section id="cpsa">
+  <h2>Protocol Analysis Lab</h2>
+  <p class="meta">Graduate Teaching Assistant · Sep 2025 – Aug 2026 · UMBC</p>
 
+  <p>UMBC's <a href="https://cybersecurity.umbc.edu/protocol-analysis-lab-pal/">Protocol Analysis Lab</a> (PAL) uses formal methods to look for structural weaknesses in cryptographic protocols, the rules computers follow when they set up secure communication. The lab has modeled protocols such as FIDO, SRP and SecureDNA, and <a href="https://github.com/egolaszewski/UMBC-Protocol-Analysis-Lab">publishes its models on GitHub</a>.</p>
+
+  <p>As a teaching assistant, I helped teach the lab's workshops on the <a href="https://github.com/mitre/cpsa">Cryptographic Protocol Shapes Analyzer</a> (CPSA). You give CPSA a model of a protocol, and it works out every essentially different way the protocol can run while an attacker controls the network. Students learn to read those results, called shapes, and spot the attacks in them.</p>
+
+  <h3>What the workshops cover</h3>
+  <ul>
+    <li><strong>Foundations:</strong> encryption, signatures, hashing and nonces, security goals, and the Dolev–Yao attacker, who can read, block and change any message but can't break the cryptography.</li>
+    <li><strong>Modeling:</strong> strand spaces, and writing protocol roles and assumptions in CPSA.</li>
+    <li><strong>Finding attacks:</strong> students analyze the Needham–Schroeder protocol, find the man-in-the-middle attack on it, and then look for flaws in other protocols.</li>
+    <li><strong>Design:</strong> students invent their own protocol for Alice and Bob to agree on a secret meeting, then use CPSA to break it and fix it.</li>
+  </ul>
+
+  <h3>Workshops I helped teach</h3>
+  <ul>
+    <li><strong>Protocol Analysis Workshop, SSR 2026</strong> (Dec 2026): a workshop held alongside the <a href="https://ssresearch26.umbc.edu/">Security Standardisation Research conference</a> in Baltimore. I was one of four instructors.</li>
+    <li><strong>PAL summer workshops</strong> (summer 2026): a multi-session course with homework, a final project and a final exam. The <a href="https://github.com/UMBC-Protocol-Analysis-Lab/CPSA-Summer-Session">course materials</a> are public.</li>
+  </ul>
+
+  <h3>Assignments I created with the PAL education team</h3>
+  <ul>
+    <li><strong>Final project</strong> (INSuRE summer session): students play a PAL researcher deciding whether a new protocol is safe for the lab to use. In it, a client and a storage server prove who they are with help from an authentication server. Students model it in CPSA, check it against the lab's security goals, and defend their conclusion in a one-page write-up and a short talk.</li>
+    <li><strong>Final exam</strong> (summer session 2): open-note, free-response questions that ask students to explain what CPSA's results mean, including what a set of shapes does and doesn't prove about a protocol.</li>
+  </ul>
+</section>
+
+<h2>Other teaching</h2>
+<div class="entries">
   <section class="entry" id="cyber-defense">
-    <h2>Graduate Research Assistant: Cyber Defense Education with Naval Academy</h2>
+    <h3>Graduate Research Assistant: Cyber Defense Education with Naval Academy</h3>
     <p class="meta">Aug 2025 – Dec 2025 · <a href="https://github.com/j027/Epic-Research-Infra">Repo</a></p>
     <ul>
       <li>Designed hands-on modules and containerized virtual environments with automated assessment checkers for a Naval Academy cyber defense course.</li>
@@ -59,7 +79,7 @@
   </section>
 
   <section class="entry" id="ai4all">
-    <h2>Student Intern: AI/ML Mentoring</h2>
+    <h3>Student Intern: AI/ML Mentoring</h3>
     <p class="meta">Jul 2024 – Dec 2024 · AI4ALL</p>
     <ul>
       <li>Guided students through foundational AI/ML coursework, explaining algorithms, the underlying math and core machine learning concepts.</li>
