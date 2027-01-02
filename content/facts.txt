@@ -1,0 +1,14 @@
+Threat model: Dolev–Yao
+Proof assistant: Lean 4
+SMT solver: Z3
+Protocol analyzers: CPSA, ProVerif
+Linux distributions: NixOS, Arch, Ubuntu
+Assembly language: x86
+Program analysis: Ghidra, GDB, angr
+Most goroutines at once: 100,000,000
+Too many goroutines: 1,000,000,000
+Time to break Double S-DES: 0.9 seconds
+Number of S-DES weak keys: 4
+An S-DES weak key: 0001001111
+Best CTF finish: 1st place, DawgCTF 2025
+Undergraduate major: Mathematics

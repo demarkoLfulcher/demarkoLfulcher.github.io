@@ -1,218 +1,155 @@
 <!doctype html>
+<!-- Written by `cargo site build`. Edit content/ instead. -->
 <html lang="en">
 <head>
-<!-- site:head -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="/css/style.css">
+<title>CV · DeMarko Fulcher</title>
+<meta name="description" property="og:description" content="CV of DeMarko Fulcher: education, research and teaching experience, projects, competitions and skills.">
+<link rel="canonical" href="https://demarkolfulcher.github.io/cv/">
+<meta property="og:title" content="CV · DeMarko Fulcher">
+<meta property="og:type" content="website">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/atom+xml" title="DeMarko Fulcher" href="/feed.xml">
-<link rel="canonical" href="https://demarkolfulcher.github.io/cv/">
-<meta property="og:url" content="https://demarkolfulcher.github.io/cv/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="CV · DeMarko Fulcher">
-<meta property="og:description" content="CV of DeMarko Fulcher: education, research and teaching experience, projects, competitions and skills.">
-<!-- /site:head -->
-<title>CV · DeMarko Fulcher</title>
-<meta name="description" content="CV of DeMarko Fulcher: education, research and teaching experience, projects, competitions and skills.">
+<link rel="stylesheet" href="/css/style.css?v=70ab5d0bc5c943da">
+<script type="module">
+import start from "/pkg/site.js?v=4440165443fa8c31";
+start({ module_or_path: "/pkg/site_bg.wasm?v=826accf90ff25ade" });
+</script>
 </head>
 <body>
-<!-- site:header -->
 <a class="skip" href="#main">Skip to content</a>
-<header class="masthead">
-  <a href="/">DeMarko Fulcher</a>
-</header>
-<div class="side">
-  <nav aria-label="Main">
-    <a href="/" data-label="about"><span>About</span></a>
-    <a href="/projects/" data-label="projects"><span>Projects</span></a>
-    <a href="/teaching/" data-label="teaching"><span>Teaching</span></a>
-    <a href="/posts/" data-label="blog"><span>Blog</span></a>
-    <a href="/cv/" data-label="cv" aria-current="page"><span>CV</span></a>
-    <a href="https://leansmiles.netlify.app/" data-label="leansmiles"><span>LeanSMILES</span></a>
-  </nav>
-</div>
-<!-- /site:header -->
-<main id="main">
-<h1>CV</h1>
-<nav class="toc" aria-label="On this page">
-  <a href="#education">Education</a>
-  <a href="#experience">Experience</a>
-  <a href="#projects">Projects</a>
-  <a href="#competitions">Competitions</a>
-  <a href="#skills">Skills</a>
-  <a href="#certifications">Certifications</a>
+<header>
+<nav aria-label="Main">
+<a href="/">About</a>
+<a href="/projects/">Projects</a>
+<a href="/teaching/">Teaching</a>
+<a href="/posts/">Blog</a>
+<a href="/cv/" aria-current="page">CV</a>
+<a href="https://leansmiles.netlify.app/">LeanSMILES</a>
 </nav>
-
+</header>
+<main id="main" tabindex="-1">
+<h1>CV</h1>
+<p><a href="#education">Education</a> · <a href="#experience">Experience</a> · <a href="#projects">Projects</a> · <a href="#competitions">Competitions</a> · <a href="#skills">Skills</a> · <a href="#certifications">Certifications</a></p>
 <p>Graduate research assistant and computer science M.S. student specializing in scientific computing, machine learning and cryptographic formal verification in Lean and other tools. Also interested in symbolic execution, binary analysis and static analysis. Currently funded by an Amazon Scientist grant for a project on probabilistic programming in Lean in the ATOMS Lab.</p>
-
 <h2 id="education">Education</h2>
-<div class="entries">
-  <section class="entry">
-    <h3>M.S., Computer Science</h3>
-    <p class="meta">Feb 2026 – May 2027 (expected) · University of Maryland, Baltimore County (UMBC), Baltimore, MD</p>
-  </section>
-  <section class="entry">
-    <h3>B.A., Mathematics</h3>
-    <p class="meta">Aug 2020 – May 2025 · University of Maryland, Baltimore County (UMBC), Baltimore, MD</p>
-  </section>
-</div>
-
+<h3>M.S., Computer Science</h3>
+<p><em>Feb 2026 – May 2027 (expected) · University of Maryland, Baltimore County (UMBC), Baltimore, MD</em></p>
+<h3>B.A., Mathematics</h3>
+<p><em>Aug 2020 – May 2025 · University of Maryland, Baltimore County (UMBC), Baltimore, MD</em></p>
 <h2 id="experience">Experience</h2>
-<div class="entries">
-  <section class="entry">
-    <h3>Graduate Research Assistant, <a href="https://atomslab.github.io/">ATOMS Lab</a>, UMBC</h3>
-    <p class="meta">July 2026 – Present · AI-Theory Oriented Molecular Science Lab · funded by an Amazon Scientist grant</p>
-    <ul>
-      <li>Define statistical thermodynamic ensembles in a formal environment and formalize the mathematics needed to derive their properties.</li>
-      <li>Implement Markov chain Monte Carlo code, in general and for simulations of molecular systems in particular, and verify it using definitions and theorems.</li>
-      <li>Develop training materials that teach scientists and engineers to use these methods and to reason rigorously about chemistry and chemical engineering.</li>
-    </ul>
-  </section>
-  <section class="entry">
-    <h3>Graduate Research Assistant, <a href="https://yiwenhu556.github.io/estel-lab.html">Estel Lab</a></h3>
-    <p class="meta">March 2026 – Present</p>
-    <ul>
-      <li>Research network security for Integrated Space-Air-Ground Networks (ISAGN) and Non-Terrestrial Networks (NTN), evaluating how resilient protocols are across LEO satellite constellations and terrestrial links.</li>
-      <li>Apply formal verification frameworks and mathematical modeling to analyze state-machine correctness, key exchange invariants and threat models in emerging 5G/6G wireless architectures.</li>
-      <li>Study mobile and IoT communication mechanisms and develop lightweight security protocols that maintain data integrity and prevent cross-layer network attacks.</li>
-    </ul>
-  </section>
-  <section class="entry">
-    <h3>IT Intern, <a href="https://bellomachre.org/">Bello Machre</a></h3>
-    <p class="meta">Jan 2026 – May 2026</p>
-    <ul>
-      <li>Tracked and documented end-of-life IT inventory slated for recycling, keeping records compliant across all retired hardware.</li>
-      <li>Researched companies in the DC and Baltimore area that offer HIPAA-compliant data and device destruction, and compiled a list of their services and price ranges.</li>
-      <li>Configured, cataloged and deployed workstations, mobile devices and peripherals for incoming staff.</li>
-    </ul>
-  </section>
-  <section class="entry">
-    <h3>Graduate Research Assistant, Cyber Defense Education with Naval Academy</h3>
-    <p class="meta">Aug 2025 – Dec 2025 · <a href="https://github.com/j027/Epic-Research-Infra">Repo</a></p>
-    <ul>
-      <li>Designed hands-on modules and containerized virtual environments with automated assessment checkers for a Naval Academy cyber defense course.</li>
-      <li>Built lab environments for non-technical students, so midshipmen could practice complex defensive techniques.</li>
-      <li>Evaluated student performance, engagement and knowledge retention to measure the impact of the teaching and improve the curriculum.</li>
-    </ul>
-  </section>
-  <section class="entry">
-    <h3>Graduate Teaching Assistant, <a href="https://cybersecurity.umbc.edu/protocol-analysis-lab-pal/">Protocol Analysis Lab (PAL)</a>, UMBC</h3>
-    <p class="meta">Sep 2025 – Aug 2026</p>
-    <ul>
-      <li>Ran interactive Cryptographic Protocol Shapes Analyzer (CPSA) workshops that taught students the core methods of formal verification and security protocol analysis.</li>
-      <li>Guided students in building formal models of complex cryptographic protocols and in using CPSA to analyze their structural security properties and find vulnerabilities.</li>
-      <li>Taught students to apply the Dolev–Yao threat model to judge how well a protocol holds up against active network adversaries.</li>
-    </ul>
-  </section>
-  <section class="entry">
-    <h3>Student Intern, <a href="https://ai-4-all.org/">AI4ALL</a></h3>
-    <p class="meta">Jul 2024 – Dec 2024</p>
-    <ul>
-      <li>Guided students through foundational AI/ML coursework, explaining algorithms, the underlying math and core machine learning concepts.</li>
-      <li>Supported students through end-to-end ML projects, with hands-on help on model architecture, data preprocessing, hyperparameter tuning and debugging.</li>
-      <li>Helped students turn theory into working supervised and unsupervised models, neural networks and data pipelines.</li>
-    </ul>
-  </section>
-</div>
-
-<h2 id="projects">Projects</h2>
-<p class="muted">More detail on each is on the <a href="/projects/">Projects page</a>.</p>
-<div class="entries">
-  <section class="entry">
-    <h3><a href="/projects/leansmiles/">LeanSMILES: Formally Verified Molecular Machine Learning in Lean 4</a></h3>
-    <p class="meta">Oct 2026 · <a href="https://leansmiles.netlify.app/">Demo</a></p>
-    <ul>
-      <li>Implemented iterative ridge regression solvers (gradient descent, Jacobi, Gauss–Seidel) in Lean 4 and proved in Mathlib that they converge to the loss minimizer, using contraction bounds under weighted diagonal dominance.</li>
-      <li>Built exact rational-arithmetic certificate checks that guarantee, before training, that a model will reach a given error tolerance, and proved each check sound.</li>
-      <li>Designed the Pipelines module, which links SMILES parsing, molecular fingerprints and certified regression into verified end-to-end ML pipelines, demonstrated on aqueous solubility prediction.</li>
-    </ul>
-  </section>
-  <section class="entry">
-    <h3>Counting Primes using Concurrency</h3>
-    <p class="meta">Mar 2026 · <a href="https://github.com/demarkoLfulcher/cmsc-621-counting-primes-using-concurrency">Repo</a></p>
-    <ul>
-      <li>Built a concurrent prime counter in Go using a dispatcher, worker and consolidator pipeline with goroutines, buffered channels and WaitGroups.</li>
-      <li>Processed a 1 GB file in about 44 seconds and a 4 GB file in under 3 minutes; ran with up to 100 million concurrent workers on a small test file.</li>
-      <li>Benchmarked runtime across worker counts, partition sizes and chunk sizes, and found where scheduling overhead stops extra workers from helping.</li>
-    </ul>
-  </section>
-  <section class="entry">
-    <h3><a href="/projects/seal-c-review/">Source Code Review of SEAL-C</a></h3>
-    <p class="meta">Feb 2026 – June 2026</p>
-    <ul>
-      <li>Reviewed the source of the SEAL-C digital media authentication framework for memory safety, reliability, and the correctness of its cryptographic signing and validation.</li>
-      <li>Found critical security flaws, including RSA padding bypasses, revoked-key bypasses, global private key exposure and memory leaks.</li>
-      <li>Wrote targeted patches and proposed a memory-safe Rust re-implementation of SEAL to eliminate memory corruption vulnerabilities.</li>
-    </ul>
-  </section>
-  <section class="entry">
-    <h3>S-DES Cryptanalysis: Meet-in-the-Middle Attack</h3>
-    <p class="meta">Feb 2025 · <a href="https://github.com/demarkoLfulcher/cmsc-487-s-des-project">Repo</a></p>
-    <ul>
-      <li>Implemented the Simplified Data Encryption Standard (S-DES) block cipher in Python from scratch, including key scheduling, Feistel rounds and weak-key analysis.</li>
-      <li>Recovered a 20-bit Double S-DES key with a meet-in-the-middle attack in about 0.9 seconds, roughly 190× faster than brute force (about 2.9 minutes).</li>
-    </ul>
-  </section>
-  <section class="entry">
-    <h3><a href="/projects/polymer-protocol/">Formal Methods Security Analysis of the Polymer Protocol</a></h3>
-    <p class="meta">Aug 2024 – May 2025</p>
-    <ul>
-      <li>Formally analyzed Polymer, a post-quantum symmetric key agreement framework that combines HARPS and Leighton–Micali schemes, using CPSA under the Dolev–Yao threat model.</li>
-      <li>Modeled multi-party protocol strands, wrote custom encryption macros to simulate XOR (which CPSA does not support natively), and found a malicious trust agent attack caused by improper low-depth HARPS key generation.</li>
-      <li>Co-wrote a paper documenting the findings and the methods and tools used in the analysis.</li>
-    </ul>
-  </section>
-</div>
-
-<h2 id="competitions">Competitions</h2>
-<div class="table-wrap">
-  <table>
-    <thead><tr><th>Competition</th><th>Result</th><th>Date</th></tr></thead>
-    <tbody>
-      <tr><td>DawgCTF 2025 (national CTF hosted by UMBC)</td><td><strong>1st Place</strong></td><td>Apr 2025</td></tr>
-      <tr><td>Spring NCL CTF</td><td><strong>13th Place</strong> (98th percentile)</td><td>Apr 2025</td></tr>
-      <tr><td>UMBC Cyber Defense Exercise (CDE) 2024</td><td><strong>2nd Place</strong></td><td>Oct 2024</td></tr>
-    </tbody>
-  </table>
-</div>
+<h3>Graduate Research Assistant, <a href="https://atomslab.github.io/">ATOMS Lab</a>, UMBC</h3>
+<p><em>July 2026 – Present · AI-Theory Oriented Molecular Science Lab · funded by an Amazon Scientist grant</em></p>
 <ul>
-  <li><strong>DawgCTF:</strong> solved challenges in web exploitation, reverse engineering, cryptography and forensics, and worked with teammates to analyze vulnerabilities and write custom exploits.</li>
-  <li><strong>NCL:</strong> solved challenges in OSINT, web exploitation, cryptography, network traffic analysis and password cracking.</li>
-  <li><strong>CDE:</strong> secured Windows systems in a simulated enterprise network (Registry, Active Directory, IIS hardening) and set up access controls and network defenses against live simulated attacks.</li>
+<li>Define statistical thermodynamic ensembles in a formal environment and formalize the mathematics needed to derive their properties.</li>
+<li>Implement Markov chain Monte Carlo code, in general and for simulations of molecular systems in particular, and verify it using definitions and theorems.</li>
+<li>Develop training materials that teach scientists and engineers to use these methods and to reason rigorously about chemistry and chemical engineering.</li>
 </ul>
-
+<h3>Graduate Research Assistant, <a href="https://yiwenhu556.github.io/estel-lab.html">Estel Lab</a></h3>
+<p><em>March 2026 – Present</em></p>
+<ul>
+<li>Research network security for Integrated Space-Air-Ground Networks (ISAGN) and Non-Terrestrial Networks (NTN), evaluating how resilient protocols are across LEO satellite constellations and terrestrial links.</li>
+<li>Apply formal verification frameworks and mathematical modeling to analyze state-machine correctness, key exchange invariants and threat models in emerging 5G/6G wireless architectures.</li>
+<li>Study mobile and IoT communication mechanisms and develop lightweight security protocols that maintain data integrity and prevent cross-layer network attacks.</li>
+</ul>
+<h3>IT Intern, <a href="https://bellomachre.org/">Bello Machre</a></h3>
+<p><em>Jan 2026 – May 2026</em></p>
+<ul>
+<li>Tracked and documented end-of-life IT inventory slated for recycling, keeping records compliant across all retired hardware.</li>
+<li>Researched companies in the DC and Baltimore area that offer HIPAA-compliant data and device destruction, and compiled a list of their services and price ranges.</li>
+<li>Configured, cataloged and deployed workstations, mobile devices and peripherals for incoming staff.</li>
+</ul>
+<h3>Graduate Research Assistant, Cyber Defense Education with Naval Academy</h3>
+<p><em>Aug 2025 – Dec 2025 · <a href="https://github.com/j027/Epic-Research-Infra">Repo</a></em></p>
+<ul>
+<li>Designed hands-on modules and containerized virtual environments with automated assessment checkers for a Naval Academy cyber defense course.</li>
+<li>Built lab environments for non-technical students, so midshipmen could practice complex defensive techniques.</li>
+<li>Evaluated student performance, engagement and knowledge retention to measure the impact of the teaching and improve the curriculum.</li>
+</ul>
+<h3>Graduate Teaching Assistant, <a href="https://cybersecurity.umbc.edu/protocol-analysis-lab-pal/">Protocol Analysis Lab (PAL)</a>, UMBC</h3>
+<p><em>Sep 2025 – Aug 2026</em></p>
+<ul>
+<li>Ran interactive Cryptographic Protocol Shapes Analyzer (CPSA) workshops that taught students the core methods of formal verification and security protocol analysis.</li>
+<li>Guided students in building formal models of complex cryptographic protocols and in using CPSA to analyze their structural security properties and find vulnerabilities.</li>
+<li>Taught students to apply the Dolev–Yao threat model to judge how well a protocol holds up against active network adversaries.</li>
+</ul>
+<h3>Student Intern, <a href="https://ai-4-all.org/">AI4ALL</a></h3>
+<p><em>Jul 2024 – Dec 2024</em></p>
+<ul>
+<li>Guided students through foundational AI/ML coursework, explaining algorithms, the underlying math and core machine learning concepts.</li>
+<li>Supported students through end-to-end ML projects, with hands-on help on model architecture, data preprocessing, hyperparameter tuning and debugging.</li>
+<li>Helped students turn theory into working supervised and unsupervised models, neural networks and data pipelines.</li>
+</ul>
+<h2 id="projects">Projects</h2>
+<p>More detail on each is on the <a href="/projects/">Projects page</a>.</p>
+<h3><a href="/projects/leansmiles/">LeanSMILES: Formally Verified Molecular Machine Learning in Lean 4</a></h3>
+<p><em>Oct 2026 · <a href="https://leansmiles.netlify.app/">Demo</a></em></p>
+<ul>
+<li>Implemented iterative ridge regression solvers (gradient descent, Jacobi, Gauss–Seidel) in Lean 4 and proved in Mathlib that they converge to the loss minimizer, using contraction bounds under weighted diagonal dominance.</li>
+<li>Built exact rational-arithmetic certificate checks that guarantee, before training, that a model will reach a given error tolerance, and proved each check sound.</li>
+<li>Designed the Pipelines module, which links SMILES parsing, molecular fingerprints and certified regression into verified end-to-end ML pipelines, demonstrated on aqueous solubility prediction.</li>
+</ul>
+<h3>Counting Primes using Concurrency</h3>
+<p><em>Mar 2026 · <a href="https://github.com/demarkoLfulcher/cmsc-621-counting-primes-using-concurrency">Repo</a></em></p>
+<ul>
+<li>Built a concurrent prime counter in Go using a dispatcher, worker and consolidator pipeline with goroutines, buffered channels and WaitGroups.</li>
+<li>Processed a 1 GB file in about 44 seconds and a 4 GB file in under 3 minutes; ran with up to 100 million concurrent workers on a small test file.</li>
+<li>Benchmarked runtime across worker counts, partition sizes and chunk sizes, and found where scheduling overhead stops extra workers from helping.</li>
+</ul>
+<h3><a href="/projects/seal-c-review/">Source Code Review of SEAL-C</a></h3>
+<p><em>Feb 2026 – June 2026</em></p>
+<ul>
+<li>Reviewed the source of the SEAL-C digital media authentication framework for memory safety, reliability, and the correctness of its cryptographic signing and validation.</li>
+<li>Found critical security flaws, including RSA padding bypasses, revoked-key bypasses, global private key exposure and memory leaks.</li>
+<li>Wrote targeted patches and proposed a memory-safe Rust re-implementation of SEAL to eliminate memory corruption vulnerabilities.</li>
+</ul>
+<h3>S-DES Cryptanalysis: Meet-in-the-Middle Attack</h3>
+<p><em>Feb 2025 · <a href="https://github.com/demarkoLfulcher/cmsc-487-s-des-project">Repo</a></em></p>
+<ul>
+<li>Implemented the Simplified Data Encryption Standard (S-DES) block cipher in Python from scratch, including key scheduling, Feistel rounds and weak-key analysis.</li>
+<li>Recovered a 20-bit Double S-DES key with a meet-in-the-middle attack in about 0.9 seconds, roughly 190× faster than brute force (about 2.9 minutes).</li>
+</ul>
+<h3><a href="/projects/polymer-protocol/">Formal Methods Security Analysis of the Polymer Protocol</a></h3>
+<p><em>Aug 2024 – May 2025</em></p>
+<ul>
+<li>Formally analyzed Polymer, a post-quantum symmetric key agreement framework that combines HARPS and Leighton–Micali schemes, using CPSA under the Dolev–Yao threat model.</li>
+<li>Modeled multi-party protocol strands, wrote custom encryption macros to simulate XOR (which CPSA does not support natively), and found a malicious trust agent attack caused by improper low-depth HARPS key generation.</li>
+<li>Co-wrote a paper documenting the findings and the methods and tools used in the analysis.</li>
+</ul>
+<h2 id="competitions">Competitions</h2>
+<table><thead><tr><th>Competition</th><th>Result</th><th>Date</th></tr></thead><tbody>
+<tr><td>DawgCTF 2025 (national CTF hosted by UMBC)</td><td><strong>1st Place</strong></td><td>Apr 2025</td></tr>
+<tr><td>Spring NCL CTF</td><td><strong>13th Place</strong> (98th percentile)</td><td>Apr 2025</td></tr>
+<tr><td>UMBC Cyber Defense Exercise (CDE) 2024</td><td><strong>2nd Place</strong></td><td>Oct 2024</td></tr>
+</tbody></table>
+<ul>
+<li><strong>DawgCTF:</strong> solved challenges in web exploitation, reverse engineering, cryptography and forensics, and worked with teammates to analyze vulnerabilities and write custom exploits.</li>
+<li><strong>NCL:</strong> solved challenges in OSINT, web exploitation, cryptography, network traffic analysis and password cracking.</li>
+<li><strong>CDE:</strong> secured Windows systems in a simulated enterprise network (Registry, Active Directory, IIS hardening) and set up access controls and network defenses against live simulated attacks.</li>
+</ul>
 <h2 id="skills">Technical skills</h2>
-<div class="table-wrap">
-  <table>
-    <thead><tr><th>Area</th><th>Tools</th></tr></thead>
-    <tbody>
-      <tr><td>Programming languages</td><td>Python, C/C++, Rust</td></tr>
-      <tr><td>Assembly</td><td>x86</td></tr>
-      <tr><td>Formal methods</td><td>Lean, Z3, CPSA, ProVerif</td></tr>
-      <tr><td>Program analysis</td><td>Ghidra, GDB, angr</td></tr>
-      <tr><td>Virtualization</td><td>VMware, VirtualBox, QEMU</td></tr>
-      <tr><td>Development tools</td><td>Git, Docker, Nix</td></tr>
-      <tr><td>Linux</td><td>NixOS, Arch, Ubuntu</td></tr>
-    </tbody>
-  </table>
-</div>
-
+<table><thead><tr><th>Area</th><th>Tools</th></tr></thead><tbody>
+<tr><td>Programming languages</td><td>Python, C/C++, Rust</td></tr>
+<tr><td>Assembly</td><td>x86</td></tr>
+<tr><td>Formal methods</td><td>Lean, Z3, CPSA, ProVerif</td></tr>
+<tr><td>Program analysis</td><td>Ghidra, GDB, angr</td></tr>
+<tr><td>Virtualization</td><td>VMware, VirtualBox, QEMU</td></tr>
+<tr><td>Development tools</td><td>Git, Docker, Nix</td></tr>
+<tr><td>Linux</td><td>NixOS, Arch, Ubuntu</td></tr>
+</tbody></table>
 <h2 id="certifications">Certifications</h2>
 <ul>
-  <li><strong>CompTIA Security+ CE</strong>: issued Sep 2025, expires Sep 2028</li>
+<li><strong>CompTIA Security+ CE</strong>: issued Sep 2025, expires Sep 2028</li>
 </ul>
 </main>
-<!-- site:footer -->
-<footer class="site-footer">
-  <nav aria-label="Elsewhere">
-    <a href="mailto:demarkf1@umbc.edu">Email</a>
-    <a href="https://github.com/demarkoLfulcher">GitHub</a>
-    <a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
-    <a href="/feed.xml">RSS</a>
-  </nav>
-  <p>&copy; DeMarko Fulcher</p>
+<footer>
+<nav aria-label="Elsewhere">
+<a href="mailto:demarkf1@umbc.edu">Email</a>
+<a href="https://github.com/demarkoLfulcher">GitHub</a>
+<a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
+<a href="/feed.xml">RSS</a>
+</nav>
 </footer>
-<!-- /site:footer -->
 </body>
 </html>

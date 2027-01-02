@@ -1,85 +1,61 @@
 <!doctype html>
+<!-- Written by `cargo site build`. Edit content/ instead. -->
 <html lang="en">
 <head>
-<!-- site:head -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="/css/style.css">
+<title>Projects · DeMarko Fulcher</title>
+<meta name="description" property="og:description" content="Research and security projects: verified molecular ML in Lean 4, a security review of SEAL-C, and a formal analysis of the Polymer protocol.">
+<link rel="canonical" href="https://demarkolfulcher.github.io/projects/">
+<meta property="og:title" content="Projects · DeMarko Fulcher">
+<meta property="og:type" content="website">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/atom+xml" title="DeMarko Fulcher" href="/feed.xml">
-<link rel="canonical" href="https://demarkolfulcher.github.io/projects/">
-<meta property="og:url" content="https://demarkolfulcher.github.io/projects/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Projects · DeMarko Fulcher">
-<meta property="og:description" content="Research and security projects: verified molecular ML in Lean 4, a security review of SEAL-C, and a formal analysis of the Polymer protocol.">
-<!-- /site:head -->
-<title>Projects · DeMarko Fulcher</title>
-<meta name="description" content="Research and security projects: verified molecular ML in Lean 4, a security review of SEAL-C, and a formal analysis of the Polymer protocol.">
+<link rel="stylesheet" href="/css/style.css?v=70ab5d0bc5c943da">
+<script type="module">
+import start from "/pkg/site.js?v=4440165443fa8c31";
+start({ module_or_path: "/pkg/site_bg.wasm?v=826accf90ff25ade" });
+</script>
 </head>
 <body>
-<!-- site:header -->
 <a class="skip" href="#main">Skip to content</a>
-<header class="masthead">
-  <a href="/">DeMarko Fulcher</a>
+<header>
+<nav aria-label="Main">
+<a href="/">About</a>
+<a href="/projects/" aria-current="page">Projects</a>
+<a href="/teaching/">Teaching</a>
+<a href="/posts/">Blog</a>
+<a href="/cv/">CV</a>
+<a href="https://leansmiles.netlify.app/">LeanSMILES</a>
+</nav>
 </header>
-<div class="side">
-  <nav aria-label="Main">
-    <a href="/" data-label="about"><span>About</span></a>
-    <a href="/projects/" data-label="projects" aria-current="page"><span>Projects</span></a>
-    <a href="/teaching/" data-label="teaching"><span>Teaching</span></a>
-    <a href="/posts/" data-label="blog"><span>Blog</span></a>
-    <a href="/cv/" data-label="cv"><span>CV</span></a>
-    <a href="https://leansmiles.netlify.app/" data-label="leansmiles"><span>LeanSMILES</span></a>
-  </nav>
-</div>
-<!-- /site:header -->
-<main id="main">
+<main id="main" tabindex="-1">
 <h1>Projects</h1>
-<p class="muted">Research, security and systems projects. Each title links to a write-up or to the code.</p>
-
-<div class="entries">
-  <article class="entry">
-    <h2><a href="/projects/leansmiles/">LeanSMILES: Formally Verified Molecular Machine Learning in Lean 4</a></h2>
-    <p class="meta">Oct 2026 · Lean 4, Mathlib</p>
-    <p>A molecular ML pipeline written in Lean 4, from SMILES parsing to ridge regression, with machine-checked proofs that its solvers converge and certificates that guarantee error bounds before training.</p>
-    <p class="actions"><a class="button" href="https://leansmiles.netlify.app/">Demo</a></p>
-  </article>
-
-  <article class="entry">
-    <h2><a href="https://github.com/demarkoLfulcher/cmsc-621-counting-primes-using-concurrency">Counting Primes using Concurrency</a></h2>
-    <p class="meta">Mar 2026 · Go · code on GitHub</p>
-    <p>A concurrent prime counter built from a dispatcher, a pool of workers and a consolidator. It processes a 1 GB file in about 44 seconds and a 4 GB file in under 3 minutes. I benchmarked it across worker counts, partition sizes and chunk sizes to find where adding workers stops helping.</p>
-  </article>
-
-  <article class="entry">
-    <h2><a href="/projects/seal-c-review/">Source Code Review of SEAL-C</a></h2>
-    <p class="meta">Feb 2026 – June 2026 · C, Rust, manual code review</p>
-    <p>A security review of the SEAL-C media authentication framework. It found RSA padding bypasses, revoked-key bypasses, global private key exposure and memory leaks, and led to a proposed memory-safe Rust re-implementation.</p>
-  </article>
-
-  <article class="entry">
-    <h2><a href="https://github.com/demarkoLfulcher/cmsc-487-s-des-project">S-DES Cryptanalysis: Meet-in-the-Middle Attack</a></h2>
-    <p class="meta">Feb 2025 · Python · code on GitHub</p>
-    <p>The Simplified DES block cipher written from scratch, plus an attack that recovers a 20-bit Double S-DES key in about 0.9 seconds, roughly 190× faster than brute force.</p>
-  </article>
-
-  <article class="entry">
-    <h2><a href="/projects/polymer-protocol/">Formal Methods Security Analysis of the Polymer Protocol</a></h2>
-    <p class="meta">Aug 2024 – May 2025 · CPSA, Dolev–Yao model</p>
-    <p>A formal analysis in CPSA of Polymer, a post-quantum symmetric key agreement protocol. It found a malicious trust agent attack caused by improper low-depth HARPS key generation.</p>
-  </article>
-</div>
+<p>Research, security and systems projects. Each title links to a write-up or to the code.</p>
+<h2><a href="/projects/leansmiles/">LeanSMILES: Formally Verified Molecular Machine Learning in Lean 4</a></h2>
+<p><em>Oct 2026 · Lean 4, Mathlib</em></p>
+<p>A molecular ML pipeline written in Lean 4, from SMILES parsing to ridge regression, with machine-checked proofs that its solvers converge and certificates that guarantee error bounds before training.</p>
+<p><a href="https://leansmiles.netlify.app/">Demo</a></p>
+<h2><a href="https://github.com/demarkoLfulcher/cmsc-621-counting-primes-using-concurrency">Counting Primes using Concurrency</a></h2>
+<p><em>Mar 2026 · Go · code on GitHub</em></p>
+<p>A concurrent prime counter built from a dispatcher, a pool of workers and a consolidator. It processes a 1 GB file in about 44 seconds and a 4 GB file in under 3 minutes. I benchmarked it across worker counts, partition sizes and chunk sizes to find where adding workers stops helping.</p>
+<h2><a href="/projects/seal-c-review/">Source Code Review of SEAL-C</a></h2>
+<p><em>Feb 2026 – June 2026 · C, Rust, manual code review</em></p>
+<p>A security review of the SEAL-C media authentication framework. It found RSA padding bypasses, revoked-key bypasses, global private key exposure and memory leaks, and led to a proposed memory-safe Rust re-implementation.</p>
+<h2><a href="https://github.com/demarkoLfulcher/cmsc-487-s-des-project">S-DES Cryptanalysis: Meet-in-the-Middle Attack</a></h2>
+<p><em>Feb 2025 · Python · code on GitHub</em></p>
+<p>The Simplified DES block cipher written from scratch, plus an attack that recovers a 20-bit Double S-DES key in about 0.9 seconds, roughly 190× faster than brute force.</p>
+<h2><a href="/projects/polymer-protocol/">Formal Methods Security Analysis of the Polymer Protocol</a></h2>
+<p><em>Aug 2024 – May 2025 · CPSA, Dolev–Yao model</em></p>
+<p>A formal analysis in CPSA of Polymer, a post-quantum symmetric key agreement protocol. It found a malicious trust agent attack caused by improper low-depth HARPS key generation.</p>
 </main>
-<!-- site:footer -->
-<footer class="site-footer">
-  <nav aria-label="Elsewhere">
-    <a href="mailto:demarkf1@umbc.edu">Email</a>
-    <a href="https://github.com/demarkoLfulcher">GitHub</a>
-    <a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
-    <a href="/feed.xml">RSS</a>
-  </nav>
-  <p>&copy; DeMarko Fulcher</p>
+<footer>
+<nav aria-label="Elsewhere">
+<a href="mailto:demarkf1@umbc.edu">Email</a>
+<a href="https://github.com/demarkoLfulcher">GitHub</a>
+<a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
+<a href="/feed.xml">RSS</a>
+</nav>
 </footer>
-<!-- /site:footer -->
 </body>
 </html>

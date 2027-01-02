@@ -1,106 +1,94 @@
 <!doctype html>
+<!-- Written by `cargo site build`. Edit content/ instead. -->
 <html lang="en">
 <head>
-<!-- site:head -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="/css/style.css">
+<title>DeMarko Fulcher</title>
+<meta name="description" property="og:description" content="CS M.S. student at UMBC and graduate research assistant in the ATOMS Lab and Estel Lab, working on formal verification in Lean 4, probabilistic programming, and security.">
+<link rel="canonical" href="https://demarkolfulcher.github.io/">
+<meta property="og:title" content="DeMarko Fulcher">
+<meta property="og:type" content="website">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/atom+xml" title="DeMarko Fulcher" href="/feed.xml">
-<link rel="canonical" href="https://demarkolfulcher.github.io/">
-<meta property="og:url" content="https://demarkolfulcher.github.io/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="DeMarko Fulcher">
-<meta property="og:description" content="CS M.S. student at UMBC and graduate research assistant in the ATOMS Lab and Estel Lab, working on formal verification in Lean 4, probabilistic programming, and security.">
-<!-- /site:head -->
-<title>DeMarko Fulcher</title>
-<meta name="description" content="CS M.S. student at UMBC and graduate research assistant in the ATOMS Lab and Estel Lab, working on formal verification in Lean 4, probabilistic programming, and security.">
+<link rel="stylesheet" href="/css/style.css?v=70ab5d0bc5c943da">
+<script type="module">
+import start from "/pkg/site.js?v=4440165443fa8c31";
+start({ module_or_path: "/pkg/site_bg.wasm?v=826accf90ff25ade" });
+</script>
 </head>
 <body>
-<!-- site:header -->
 <a class="skip" href="#main">Skip to content</a>
-<header class="masthead">
-  <a href="mailto:demarkf1@umbc.edu">demarkf1@umbc.edu</a>
+<header>
+<nav aria-label="Main">
+<a href="/" aria-current="page">About</a>
+<a href="/projects/">Projects</a>
+<a href="/teaching/">Teaching</a>
+<a href="/posts/">Blog</a>
+<a href="/cv/">CV</a>
+<a href="https://leansmiles.netlify.app/">LeanSMILES</a>
+</nav>
 </header>
-<div class="side">
-  <img class="portrait" src="/images/demarko.jpg" alt="DeMarko Fulcher in a yellow Bmore beanie and glasses, looking off to the side." width="200" height="257">
-  <nav aria-label="Main">
-    <a href="/" data-label="about" aria-current="page"><span>About</span></a>
-    <a href="/projects/" data-label="projects"><span>Projects</span></a>
-    <a href="/teaching/" data-label="teaching"><span>Teaching</span></a>
-    <a href="/posts/" data-label="blog"><span>Blog</span></a>
-    <a href="/cv/" data-label="cv"><span>CV</span></a>
-    <a href="https://leansmiles.netlify.app/" data-label="leansmiles"><span>LeanSMILES</span></a>
-  </nav>
+<main id="main" tabindex="-1">
+<h1>DeMarko Fulcher</h1>
+<div class="intro">
+<img src="/images/demarko.jpg" alt="DeMarko Fulcher in a yellow Bmore beanie and glasses, looking off to the side." width="140" height="180">
+<div>
+<p>CS M.S. student (2026–2027)<br />
+<a href="https://umbc.edu/">University of Maryland, Baltimore County</a><br />
+<a href="https://atomslab.github.io/">ATOMS Lab</a><br />
+<a href="https://yiwenhu556.github.io/estel-lab.html">Estel Lab</a><br />
+Baltimore, MD<br />
+he/him</p>
 </div>
-<!-- /site:header -->
-<main id="main" class="prose">
-<h1 class="hello">Hello!</h1>
-
-<p>I'm <strong>DeMarko Fulcher</strong>. Welcome to my web page.</p>
-
-<p class="facts">
-  CS M.S. student, UMBC (2026&ndash;2027)<br>
-  <strong>Labs</strong>: <a href="https://atomslab.github.io/">ATOMS Lab</a>, <a href="https://yiwenhu556.github.io/estel-lab.html">Estel Lab</a><br>
-  <strong>Location</strong>: Baltimore, MD &middot; he/him<br>
-  <span id="fact"><strong>Threat model</strong>: Dolev&ndash;Yao</span>
-</p>
-
+<div>
+<p>Graduate Research Assistant<br />
+E-mail: <a href="mailto:demarkf1@umbc.edu">demarkf1@umbc.edu</a><br />
+<a href="/cv/">Curriculum Vitae</a><br />
+<a href="https://github.com/demarkoLfulcher">GitHub</a><br />
+<a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a><br />
+<span id="fact"><strong>Threat model</strong>: Dolev–Yao</span></p>
+</div>
+</div>
 <p>I'm a computer science master's student at the University of Maryland, Baltimore County, where I also got my bachelor's in mathematics. I spend my time proving software correct and finding out where real systems break.</p>
-
-<p>In the <a href="https://atomslab.github.io/">ATOMS Lab</a> I work on probabilistic programming in Lean, funded by an Amazon Scientist grant. I define statistical thermodynamic ensembles in Lean and formalize the math needed to derive their properties. I also write Markov chain Monte Carlo code for simulating molecules, and then verify it. Part of the job is making training materials, so that scientists and engineers can use these methods too.</p>
-
-<p>In the <a href="https://yiwenhu556.github.io/estel-lab.html">Estel Lab</a> I work on the security of networks that join satellites, aircraft and the ground. I look at how well protocols hold up between low-orbit satellites and ground links, and I use formal models to check key exchanges and state machines in new 5G and 6G designs.</p>
-
-<p><a href="/projects/leansmiles/">LeanSMILES</a> is molecular machine learning written and verified in Lean 4. SMILES is a way of writing a molecule as a line of text; LeanSMILES reads that text and predicts how well the molecule dissolves in water. Its solvers come with proofs that they converge, and it can guarantee an error bound before any training happens. You can <a href="https://leansmiles.netlify.app/">try the demo</a>.</p>
-
-<p>I also break things. I used a protocol analyzer called CPSA to find <a href="/projects/polymer-protocol/">an attack on Polymer</a>, a post-quantum key agreement protocol. I reviewed <a href="/projects/seal-c-review/">the source code of SEAL-C</a>, which is supposed to prove that digital media is authentic, and found ways around its RSA padding checks and its key revocation. And I recovered a Double S-DES key with <a href="https://github.com/demarkoLfulcher/cmsc-487-s-des-project">a meet-in-the-middle attack</a> in about 0.9 seconds. Brute force took 2.9 minutes. I'd like to do more with symbolic execution, binary analysis and static analysis.</p>
-
-<p>I wrote <a href="https://github.com/demarkoLfulcher/cmsc-621-counting-primes-using-concurrency">a Go program that counts primes</a> in very large files. It gets through 4 GB in under 3 minutes. On a small file it will run with 100 million workers. With a billion, it hangs.</p>
-
-<p>I <a href="/teaching/">teach</a>, too. I helped run <a href="/teaching/#cpsa">CPSA workshops</a> in UMBC's <a href="https://cybersecurity.umbc.edu/protocol-analysis-lab-pal/">Protocol Analysis Lab</a>, built <a href="https://github.com/j027/Epic-Research-Infra">hands-on labs</a> for a Naval Academy cyber defense course, and helped students with machine learning at <a href="https://ai-4-all.org/">AI4ALL</a>.</p>
-
-<p>Sometimes I <a href="/cv/#competitions">compete</a>: 1st place at DawgCTF 2025, 2nd place at UMBC's 2024 cyber defense exercise, and 13th place (98th percentile) in the Spring 2025 National Cyber League.</p>
-
-<p>Away from research, I'm interested in algorithmic music and in free and open-source software, and I'm a member of the Maryland Beyond40 chapter. If you'd like to talk about any of this, <a href="mailto:demarkf1@umbc.edu">email me</a>. The formal version of this page is <a href="/cv/">my CV</a>.</p>
-
-<!-- site:recent-posts -->
-<!-- /site:recent-posts -->
-
-<script>
-// Shows one of these at random on each visit. Add your own: ["Label", "Value"].
-const facts = [
-  ["Threat model", "Dolev–Yao"],
-  ["Proof assistant", "Lean 4"],
-  ["SMT solver", "Z3"],
-  ["Protocol analyzers", "CPSA, ProVerif"],
-  ["Linux distributions", "NixOS, Arch, Ubuntu"],
-  ["Assembly language", "x86"],
-  ["Program analysis", "Ghidra, GDB, angr"],
-  ["Most goroutines at once", "100,000,000"],
-  ["Too many goroutines", "1,000,000,000"],
-  ["Time to break Double S-DES", "0.9 seconds"],
-  ["Number of S-DES weak keys", "4"],
-  ["An S-DES weak key", "0001001111"],
-  ["Best CTF finish", "1st place, DawgCTF 2025"],
-  ["Undergraduate major", "Mathematics"],
-];
-const [label, value] = facts[Math.floor(Math.random() * facts.length)];
-const bold = document.createElement("strong");
-bold.textContent = label;
-document.getElementById("fact").replaceChildren(bold, ": " + value);
-</script>
+<h2>Current Research</h2>
+<ul>
+<li><strong><a href="https://atomslab.github.io/">ATOMS Lab</a>:</strong> I work on probabilistic programming in Lean, funded by an Amazon Scientist grant. I define statistical thermodynamic ensembles in Lean and formalize the math needed to derive their properties. I also write Markov chain Monte Carlo code for simulating molecules, and then verify it. Part of the job is making training materials, so that scientists and engineers can use these methods too.</li>
+<li><strong><a href="https://yiwenhu556.github.io/estel-lab.html">Estel Lab</a>:</strong> I work on the security of networks that join satellites, aircraft and the ground. I look at how well protocols hold up between low-orbit satellites and ground links, and I use formal models to check key exchanges and state machines in new 5G and 6G designs.</li>
+</ul>
+<p>I'd like to do more with symbolic execution, binary analysis and static analysis.</p>
+<h2>Projects</h2>
+<ul>
+<li><strong><a href="/projects/leansmiles/">LeanSMILES</a></strong> is molecular machine learning written and verified in Lean 4. SMILES is a way of writing a molecule as a line of text; LeanSMILES reads that text and predicts how well the molecule dissolves in water. Its solvers come with proofs that they converge, and it can guarantee an error bound before any training happens. You can <a href="https://leansmiles.netlify.app/">try the demo</a>.</li>
+<li><strong><a href="/projects/polymer-protocol/">Polymer</a>:</strong> I used a protocol analyzer called CPSA to find an attack on this post-quantum key agreement protocol.</li>
+<li><strong><a href="/projects/seal-c-review/">SEAL-C</a>:</strong> I reviewed the source code of this framework, which is supposed to prove that digital media is authentic, and found ways around its RSA padding checks and its key revocation.</li>
+<li><strong><a href="https://github.com/demarkoLfulcher/cmsc-487-s-des-project">Double S-DES</a>:</strong> I recovered a key with a meet-in-the-middle attack in about 0.9 seconds. Brute force took 2.9 minutes.</li>
+<li><strong><a href="https://github.com/demarkoLfulcher/cmsc-621-counting-primes-using-concurrency">Counting primes</a>:</strong> I wrote a Go program that counts primes in very large files. It gets through 4 GB in under 3 minutes. On a small file it will run with 100 million workers. With a billion, it hangs.</li>
+</ul>
+<p><strong><a href="/projects/">All projects</a></strong></p>
+<h2>Teaching</h2>
+<ul>
+<li>I helped run <a href="/teaching/#cpsa">CPSA workshops</a> in UMBC's <a href="https://cybersecurity.umbc.edu/protocol-analysis-lab-pal/">Protocol Analysis Lab</a>.</li>
+<li>I built <a href="https://github.com/j027/Epic-Research-Infra">hands-on labs</a> for a Naval Academy cyber defense course.</li>
+<li>I helped students with machine learning at <a href="https://ai-4-all.org/">AI4ALL</a>.</li>
+</ul>
+<p><strong><a href="/teaching/">More about my teaching</a></strong></p>
+<h2>Competitions</h2>
+<ul>
+<li>1st place, DawgCTF 2025</li>
+<li>2nd place, UMBC's 2024 cyber defense exercise</li>
+<li>13th place (98th percentile), Spring 2025 National Cyber League</li>
+</ul>
+<h2>Away from Research</h2>
+<p>I'm interested in algorithmic music and in free and open-source software, and I'm a member of the Maryland Beyond40 chapter. If you'd like to talk about any of this, <a href="mailto:demarkf1@umbc.edu">email me</a>.</p>
 </main>
-<!-- site:footer -->
-<footer class="site-footer">
-  <nav aria-label="Elsewhere">
-    <a href="mailto:demarkf1@umbc.edu">Email</a>
-    <a href="https://github.com/demarkoLfulcher">GitHub</a>
-    <a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
-    <a href="/feed.xml">RSS</a>
-  </nav>
-  <p>&copy; DeMarko Fulcher</p>
+<footer>
+<nav aria-label="Elsewhere">
+<a href="mailto:demarkf1@umbc.edu">Email</a>
+<a href="https://github.com/demarkoLfulcher">GitHub</a>
+<a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
+<a href="/feed.xml">RSS</a>
+</nav>
 </footer>
-<!-- /site:footer -->
 </body>
 </html>

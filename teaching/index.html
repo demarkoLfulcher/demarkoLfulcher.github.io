@@ -1,104 +1,81 @@
 <!doctype html>
+<!-- Written by `cargo site build`. Edit content/ instead. -->
 <html lang="en">
 <head>
-<!-- site:head -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="/css/style.css">
+<title>Teaching · DeMarko Fulcher</title>
+<meta name="description" property="og:description" content="Teaching and mentoring in formal security protocol analysis (CPSA) and machine learning.">
+<link rel="canonical" href="https://demarkolfulcher.github.io/teaching/">
+<meta property="og:title" content="Teaching · DeMarko Fulcher">
+<meta property="og:type" content="website">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/atom+xml" title="DeMarko Fulcher" href="/feed.xml">
-<link rel="canonical" href="https://demarkolfulcher.github.io/teaching/">
-<meta property="og:url" content="https://demarkolfulcher.github.io/teaching/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Teaching · DeMarko Fulcher">
-<meta property="og:description" content="Teaching and mentoring in formal security protocol analysis (CPSA) and machine learning.">
-<!-- /site:head -->
-<title>Teaching · DeMarko Fulcher</title>
-<meta name="description" content="Teaching and mentoring in formal security protocol analysis (CPSA) and machine learning.">
+<link rel="stylesheet" href="/css/style.css?v=70ab5d0bc5c943da">
+<script type="module">
+import start from "/pkg/site.js?v=4440165443fa8c31";
+start({ module_or_path: "/pkg/site_bg.wasm?v=826accf90ff25ade" });
+</script>
 </head>
 <body>
-<!-- site:header -->
 <a class="skip" href="#main">Skip to content</a>
-<header class="masthead">
-  <a href="/">DeMarko Fulcher</a>
+<header>
+<nav aria-label="Main">
+<a href="/">About</a>
+<a href="/projects/">Projects</a>
+<a href="/teaching/" aria-current="page">Teaching</a>
+<a href="/posts/">Blog</a>
+<a href="/cv/">CV</a>
+<a href="https://leansmiles.netlify.app/">LeanSMILES</a>
+</nav>
 </header>
-<div class="side">
-  <nav aria-label="Main">
-    <a href="/" data-label="about"><span>About</span></a>
-    <a href="/projects/" data-label="projects"><span>Projects</span></a>
-    <a href="/teaching/" data-label="teaching" aria-current="page"><span>Teaching</span></a>
-    <a href="/posts/" data-label="blog"><span>Blog</span></a>
-    <a href="/cv/" data-label="cv"><span>CV</span></a>
-    <a href="https://leansmiles.netlify.app/" data-label="leansmiles"><span>LeanSMILES</span></a>
-  </nav>
-</div>
-<!-- /site:header -->
-<main id="main">
+<main id="main" tabindex="-1">
 <h1>Teaching</h1>
-<p class="muted">Teaching and mentoring in protocol analysis, cyber defense and machine learning.</p>
-
-<section id="cpsa">
-  <h2>Protocol Analysis Lab</h2>
-  <p class="meta">Graduate Teaching Assistant · Sep 2025 – Aug 2026 · UMBC</p>
-
-  <p>UMBC's <a href="https://cybersecurity.umbc.edu/protocol-analysis-lab-pal/">Protocol Analysis Lab</a> (PAL) uses formal methods to look for structural weaknesses in cryptographic protocols, the rules computers follow when they set up secure communication. The lab has modeled protocols such as FIDO, SRP and SecureDNA, and <a href="https://github.com/egolaszewski/UMBC-Protocol-Analysis-Lab">publishes its models on GitHub</a>.</p>
-
-  <p>As a teaching assistant, I helped teach the lab's workshops on the <a href="https://github.com/mitre/cpsa">Cryptographic Protocol Shapes Analyzer</a> (CPSA). You give CPSA a model of a protocol, and it works out every essentially different way the protocol can run while an attacker controls the network. Students learn to read those results, called shapes, and spot the attacks in them.</p>
-
-  <h3>What the workshops cover</h3>
-  <ul>
-    <li><strong>Foundations:</strong> encryption, signatures, hashing and nonces, security goals, and the Dolev–Yao attacker, who can read, block and change any message but can't break the cryptography.</li>
-    <li><strong>Modeling:</strong> strand spaces, and writing protocol roles and assumptions in CPSA.</li>
-    <li><strong>Finding attacks:</strong> students analyze the Needham–Schroeder protocol, find the man-in-the-middle attack on it, and then look for flaws in other protocols.</li>
-    <li><strong>Design:</strong> students invent their own protocol for Alice and Bob to agree on a secret meeting, then use CPSA to break it and fix it.</li>
-  </ul>
-
-  <h3>Workshops I helped teach</h3>
-  <ul>
-    <li><strong>Protocol Analysis Workshop, SSR 2026</strong> (Dec 2026): a workshop held alongside the <a href="https://ssresearch26.umbc.edu/">Security Standardisation Research conference</a> in Baltimore. I was one of four instructors.</li>
-    <li><strong>PAL summer workshops</strong> (summer 2026): a multi-session course with homework, a final project and a final exam. The <a href="https://github.com/UMBC-Protocol-Analysis-Lab/CPSA-Summer-Session">course materials</a> are public.</li>
-  </ul>
-
-  <h3>Assignments I created with the PAL education team</h3>
-  <ul>
-    <li><strong>Final project</strong> (INSuRE summer session): students play a PAL researcher deciding whether a new protocol is safe for the lab to use. In it, a client and a storage server prove who they are with help from an authentication server. Students model it in CPSA, check it against the lab's security goals, and defend their conclusion in a one-page write-up and a short talk.</li>
-    <li><strong>Final exam</strong> (summer session 2): open-note, free-response questions that ask students to explain what CPSA's results mean, including what a set of shapes does and doesn't prove about a protocol.</li>
-  </ul>
-</section>
-
+<p>Teaching and mentoring in protocol analysis, cyber defense and machine learning.</p>
+<h2 id="cpsa">Protocol Analysis Lab</h2>
+<p><em>Graduate Teaching Assistant · Sep 2025 – Aug 2026 · UMBC</em></p>
+<p>UMBC's <a href="https://cybersecurity.umbc.edu/protocol-analysis-lab-pal/">Protocol Analysis Lab</a> (PAL) uses formal methods to look for structural weaknesses in cryptographic protocols, the rules computers follow when they set up secure communication. The lab has modeled protocols such as FIDO, SRP and SecureDNA, and <a href="https://github.com/egolaszewski/UMBC-Protocol-Analysis-Lab">publishes its models on GitHub</a>.</p>
+<p>As a teaching assistant, I helped teach the lab's workshops on the <a href="https://github.com/mitre/cpsa">Cryptographic Protocol Shapes Analyzer</a> (CPSA). You give CPSA a model of a protocol, and it works out every essentially different way the protocol can run while an attacker controls the network. Students learn to read those results, called shapes, and spot the attacks in them.</p>
+<h3>What the workshops cover</h3>
+<ul>
+<li><strong>Foundations:</strong> encryption, signatures, hashing and nonces, security goals, and the Dolev–Yao attacker, who can read, block and change any message but can't break the cryptography.</li>
+<li><strong>Modeling:</strong> strand spaces, and writing protocol roles and assumptions in CPSA.</li>
+<li><strong>Finding attacks:</strong> students analyze the Needham–Schroeder protocol, find the man-in-the-middle attack on it, and then look for flaws in other protocols.</li>
+<li><strong>Design:</strong> students invent their own protocol for Alice and Bob to agree on a secret meeting, then use CPSA to break it and fix it.</li>
+</ul>
+<h3>Workshops I helped teach</h3>
+<ul>
+<li><strong>Protocol Analysis Workshop, SSR 2026</strong> (Dec 2026): a workshop held alongside the <a href="https://ssresearch26.umbc.edu/">Security Standardisation Research conference</a> in Baltimore. I was one of four instructors.</li>
+<li><strong>PAL summer workshops</strong> (summer 2026): a multi-session course with homework, a final project and a final exam. The <a href="https://github.com/UMBC-Protocol-Analysis-Lab/CPSA-Summer-Session">course materials</a> are public.</li>
+</ul>
+<h3>Assignments I created with the PAL education team</h3>
+<ul>
+<li><strong>Final project</strong> (INSuRE summer session): students play a PAL researcher deciding whether a new protocol is safe for the lab to use. In it, a client and a storage server prove who they are with help from an authentication server. Students model it in CPSA, check it against the lab's security goals, and defend their conclusion in a one-page write-up and a short talk.</li>
+<li><strong>Final exam</strong> (summer session 2): open-note, free-response questions that ask students to explain what CPSA's results mean, including what a set of shapes does and doesn't prove about a protocol.</li>
+</ul>
 <h2>Other teaching</h2>
-<div class="entries">
-  <section class="entry" id="cyber-defense">
-    <h3>Graduate Research Assistant: Cyber Defense Education with Naval Academy</h3>
-    <p class="meta">Aug 2025 – Dec 2025 · <a href="https://github.com/j027/Epic-Research-Infra">Repo</a></p>
-    <ul>
-      <li>Designed hands-on modules and containerized virtual environments with automated assessment checkers for a Naval Academy cyber defense course.</li>
-      <li>Built lab environments for non-technical students, so midshipmen could practice complex defensive techniques.</li>
-      <li>Evaluated student performance, engagement and knowledge retention to measure the impact of the teaching and improve the curriculum.</li>
-    </ul>
-  </section>
-
-  <section class="entry" id="ai4all">
-    <h3>Student Intern: AI/ML Mentoring</h3>
-    <p class="meta">Jul 2024 – Dec 2024 · AI4ALL</p>
-    <ul>
-      <li>Guided students through foundational AI/ML coursework, explaining algorithms, the underlying math and core machine learning concepts.</li>
-      <li>Supported students through end-to-end ML projects, with hands-on help on model architecture, data preprocessing, hyperparameter tuning and debugging.</li>
-      <li>Helped students turn theory into working supervised and unsupervised models, neural networks and data pipelines.</li>
-    </ul>
-  </section>
-</div>
+<h3 id="cyber-defense">Graduate Research Assistant: Cyber Defense Education with Naval Academy</h3>
+<p><em>Aug 2025 – Dec 2025 · <a href="https://github.com/j027/Epic-Research-Infra">Repo</a></em></p>
+<ul>
+<li>Designed hands-on modules and containerized virtual environments with automated assessment checkers for a Naval Academy cyber defense course.</li>
+<li>Built lab environments for non-technical students, so midshipmen could practice complex defensive techniques.</li>
+<li>Evaluated student performance, engagement and knowledge retention to measure the impact of the teaching and improve the curriculum.</li>
+</ul>
+<h3 id="ai4all">Student Intern: AI/ML Mentoring</h3>
+<p><em>Jul 2024 – Dec 2024 · AI4ALL</em></p>
+<ul>
+<li>Guided students through foundational AI/ML coursework, explaining algorithms, the underlying math and core machine learning concepts.</li>
+<li>Supported students through end-to-end ML projects, with hands-on help on model architecture, data preprocessing, hyperparameter tuning and debugging.</li>
+<li>Helped students turn theory into working supervised and unsupervised models, neural networks and data pipelines.</li>
+</ul>
 </main>
-<!-- site:footer -->
-<footer class="site-footer">
-  <nav aria-label="Elsewhere">
-    <a href="mailto:demarkf1@umbc.edu">Email</a>
-    <a href="https://github.com/demarkoLfulcher">GitHub</a>
-    <a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
-    <a href="/feed.xml">RSS</a>
-  </nav>
-  <p>&copy; DeMarko Fulcher</p>
+<footer>
+<nav aria-label="Elsewhere">
+<a href="mailto:demarkf1@umbc.edu">Email</a>
+<a href="https://github.com/demarkoLfulcher">GitHub</a>
+<a href="https://www.linkedin.com/in/demarko-fulcher-UMBC">LinkedIn</a>
+<a href="/feed.xml">RSS</a>
+</nav>
 </footer>
-<!-- /site:footer -->
 </body>
 </html>
